@@ -36,7 +36,7 @@ expo-env.d.ts
 .metro-health-check*
 
 # Optional heavy generated video output folders (keep repo lightweight)
-globetrotter/brag-output*/
+TripInside - Web/brag-output*/
 tripinside-mobile/brag-output*/
 
 # Logs & OS files
