@@ -1,0 +1,34 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "auth": {
+    "providers": {
+      "anonymous": true,
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "TripInside",
+        "supportEmail": "shubham29desai@gmail.com",
+        "authorizedRedirectUris": [
+          "https://tripinside-c1834.firebaseapp.com/__/auth/handler",
+          "http://127.0.0.1:5173",
+          "http://localhost:5173"
+        ]
+      }
+    }
+  }
+}

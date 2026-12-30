@@ -1,0 +1,4921 @@
+[
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "country": "India",
+    "region": "India",
+    "lat": 26.9124,
+    "lng": 75.7873,
+    "tagline": "Amber sandstone forts, vibrant bazaars, and royal stepwells.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 65,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #0B6E99 0%, #D97706 100%)",
+    "image": "/images/dest-jaipur.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Amber Fort Sunrise Tour",
+        "category": "sightseeing",
+        "startTime": "07:30",
+        "endTime": "10:30",
+        "costUsd": 12,
+        "notes": "Arrive before tour buses; climb the ramparts for panoramic views."
+      },
+      {
+        "title": "Dal Baati Churma Lunch",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "14:15",
+        "costUsd": 9,
+        "notes": "Traditional Rajasthani thali near Johari Bazaar."
+      },
+      {
+        "title": "Hawa Mahal & City Palace",
+        "category": "sightseeing",
+        "startTime": "15:00",
+        "endTime": "17:30",
+        "costUsd": 14,
+        "notes": "Golden-hour reflections from rooftop cafes opposite Hawa Mahal."
+      },
+      {
+        "title": "Heritage Haveli Stay",
+        "category": "lodging",
+        "startTime": "20:00",
+        "endTime": "08:00",
+        "costUsd": 48,
+        "notes": "Restored courtyard hotel in the old walled city."
+      }
+    ]
+  },
+  {
+    "id": "udaipur",
+    "name": "Udaipur",
+    "country": "India",
+    "region": "India",
+    "lat": 24.5854,
+    "lng": 73.7125,
+    "tagline": "Lake Pichola palaces, marble ghats, and quiet hillside cafés.",
+    "bestSeason": "Sep – Mar",
+    "avgDailyUsd": 72,
+    "rating": 4.9,
+    "tags": [
+      "relaxed",
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #085476 0%, #0F766E 100%)",
+    "image": "/images/dest-udaipur.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "City Palace Museum",
+        "category": "sightseeing",
+        "startTime": "09:30",
+        "endTime": "12:00",
+        "costUsd": 10,
+        "notes": "Allow two hours for courtyards and lake terraces."
+      },
+      {
+        "title": "Sunset Boat on Lake Pichola",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "18:15",
+        "costUsd": 11,
+        "notes": "Passes Jag Mandir with Aravalli ridge backdrop."
+      },
+      {
+        "title": "Lakeside Dinner at Ambrai Ghat",
+        "category": "food",
+        "startTime": "19:30",
+        "endTime": "21:15",
+        "costUsd": 18,
+        "notes": "Reserve front-row table overlooking the illuminated palace."
+      }
+    ]
+  },
+  {
+    "id": "goa",
+    "name": "Goa",
+    "country": "India",
+    "region": "India",
+    "lat": 15.4909,
+    "lng": 73.8278,
+    "tagline": "Portuguese lanes in Fontainhas, coastal forts, and sunlit beaches.",
+    "bestSeason": "Nov – Feb",
+    "avgDailyUsd": 78,
+    "rating": 4.7,
+    "tags": [
+      "relaxed",
+      "food",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg, #0284C7 0%, #0D9488 100%)",
+    "image": "/images/dest-goa.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Fontainhas Heritage Walk",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "10:30",
+        "costUsd": 8,
+        "notes": "Pastel colonial villas, bakeries, and art galleries in Panjim."
+      },
+      {
+        "title": "Coastal Seafood Shack Lunch",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "14:30",
+        "costUsd": 15,
+        "notes": "Fresh catch fish curry and sol kadhi."
+      },
+      {
+        "title": "Chapora Fort & Vagator Sunset",
+        "category": "sightseeing",
+        "startTime": "16:30",
+        "endTime": "18:30",
+        "costUsd": 5,
+        "notes": "Short uphill walk with wide Arabian Sea views."
+      }
+    ]
+  },
+  {
+    "id": "leh",
+    "name": "Leh-Ladakh",
+    "country": "India",
+    "region": "India",
+    "lat": 34.1526,
+    "lng": 77.5771,
+    "tagline": "High-altitude passes, sapphire glacial lakes, and cliffside monasteries.",
+    "bestSeason": "May – Sep",
+    "avgDailyUsd": 88,
+    "rating": 4.9,
+    "tags": [
+      "adventure",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg, #1E3A8A 0%, #0B6E99 100%)",
+    "image": "/images/dest-ladakh.jpg",
+    "suggestedDays": 5,
+    "highlights": [
+      {
+        "title": "Thiksey Monastery Morning Prayers",
+        "category": "sightseeing",
+        "startTime": "07:00",
+        "endTime": "09:30",
+        "costUsd": 6,
+        "notes": "Acclimatize gently on day two before high passes."
+      },
+      {
+        "title": "Shanti Stupa Sunset",
+        "category": "sightseeing",
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "costUsd": 0,
+        "notes": "Sweeping valley light over Stok Kangri range."
+      },
+      {
+        "title": "Tibetan Thukpa & Momos",
+        "category": "food",
+        "startTime": "19:30",
+        "endTime": "20:45",
+        "costUsd": 8,
+        "notes": "Warm local meal near Main Bazaar."
+      }
+    ]
+  },
+  {
+    "id": "tokyo",
+    "name": "Tokyo",
+    "country": "Japan",
+    "region": "Asia",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "tagline": "Cedar shrines beside neon avenues, ramen alleys, and spotless rail.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 145,
+    "rating": 4.9,
+    "tags": [
+      "food",
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #0F1D2B 0%, #0B6E99 100%)",
+    "image": "/images/dest-tokyo.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Senso-ji & Asakusa Morning",
+        "category": "sightseeing",
+        "startTime": "08:00",
+        "endTime": "10:00",
+        "costUsd": 0,
+        "notes": "Walk Nakamise-dori early for calm atmosphere."
+      },
+      {
+        "title": "Tsukiji Outer Market Tasting",
+        "category": "food",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "costUsd": 24,
+        "notes": "Try tamagoyaki, matcha, and fresh grilled skewers."
+      },
+      {
+        "title": "Shibuya Sky Observatory",
+        "category": "other",
+        "startTime": "16:30",
+        "endTime": "18:00",
+        "costUsd": 18,
+        "notes": "Book sunset slot two weeks ahead."
+      },
+      {
+        "title": "Shinjuku Izakaya Dinner",
+        "category": "food",
+        "startTime": "19:30",
+        "endTime": "21:30",
+        "costUsd": 32,
+        "notes": "Small counter spots in Omoide Yokocho."
+      }
+    ]
+  },
+  {
+    "id": "kyoto",
+    "name": "Kyoto",
+    "country": "Japan",
+    "region": "Asia",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "tagline": "Moss temples, crimson torii gates, bamboo groves, and tea houses.",
+    "bestSeason": "Mar – Apr, Nov",
+    "avgDailyUsd": 138,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "nature",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg, #1E293B 0%, #B45309 100%)",
+    "image": "/images/dest-kyoto.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Fushimi Inari Dawn Hike",
+        "category": "sightseeing",
+        "startTime": "06:30",
+        "endTime": "08:30",
+        "costUsd": 0,
+        "notes": "Crowd-free climb through thousands of vermilion gates."
+      },
+      {
+        "title": "Uji Matcha Tea Ceremony",
+        "category": "other",
+        "startTime": "11:00",
+        "endTime": "12:30",
+        "costUsd": 36,
+        "notes": "Intimate machiya townhouse session with sweets."
+      },
+      {
+        "title": "Arashiyama Bamboo Grove",
+        "category": "sightseeing",
+        "startTime": "15:00",
+        "endTime": "17:00",
+        "costUsd": 6,
+        "notes": "Combine with Tenryu-ji garden and river bridge."
+      }
+    ]
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "tagline": "Boulevard cafés, river bridges, impressionist galleries, and bakeries.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 185,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg, #1D4ED8 0%, #0F1D2B 100%)",
+    "image": "/images/dest-paris.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Musée d'Orsay Morning",
+        "category": "sightseeing",
+        "startTime": "09:30",
+        "endTime": "12:00",
+        "costUsd": 18,
+        "notes": "Beaux-Arts railway station housing Monet and Van Gogh."
+      },
+      {
+        "title": "Le Marais Boulangerie & Bistro",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "14:30",
+        "costUsd": 28,
+        "notes": "Seasonal lunch prix-fixe menu."
+      },
+      {
+        "title": "Seine River Walk & Pont Neuf",
+        "category": "other",
+        "startTime": "17:30",
+        "endTime": "19:00",
+        "costUsd": 0,
+        "notes": "Classic sunset route from Île de la Cité."
+      }
+    ]
+  },
+  {
+    "id": "lisbon",
+    "name": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "tagline": "Sunlit tiled hills, vintage trams, Atlantic miradouros, and pastel de nata.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 120,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg, #0369A1 0%, #D97706 100%)",
+    "image": "/images/dest-lisbon.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Alfama & Miradouro de Santa Luzia",
+        "category": "sightseeing",
+        "startTime": "09:00",
+        "endTime": "11:30",
+        "costUsd": 0,
+        "notes": "Terracotta rooftops overlooking the Tagus estuary."
+      },
+      {
+        "title": "Pastéis de Belém & Time Out Market",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "14:30",
+        "costUsd": 20,
+        "notes": "Sample petiscos and custard tarts fresh from the oven."
+      },
+      {
+        "title": "Tram 28 Loop & Sunset Drink",
+        "category": "transit",
+        "startTime": "16:30",
+        "endTime": "18:00",
+        "costUsd": 6,
+        "notes": "Ride early or late to avoid peak midday queues."
+      }
+    ]
+  },
+  {
+    "id": "interlaken",
+    "name": "Interlaken",
+    "country": "Switzerland",
+    "region": "Europe",
+    "lat": 46.6863,
+    "lng": 7.8632,
+    "tagline": "Turquoise alpine lakes framed by Eiger, Mönch, and Jungfrau peaks.",
+    "bestSeason": "Jun – Sep, Dec – Feb",
+    "avgDailyUsd": 210,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg, #0B6E99 0%, #334155 100%)",
+    "image": "/images/dest-interlaken.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Harder Kulm Ridge Funicular",
+        "category": "sightseeing",
+        "startTime": "09:30",
+        "endTime": "11:30",
+        "costUsd": 42,
+        "notes": "Two-lake bridge viewpoint above Interlaken."
+      },
+      {
+        "title": "Lake Brienz Turquoise Ferry",
+        "category": "transit",
+        "startTime": "13:30",
+        "endTime": "15:30",
+        "costUsd": 30,
+        "notes": "Stop at Iseltwald pier and Giessbach waterfalls."
+      },
+      {
+        "title": "Swiss Alpine Chalet Dinner",
+        "category": "food",
+        "startTime": "18:30",
+        "endTime": "20:00",
+        "costUsd": 38,
+        "notes": "Warm rösti and local cheese board."
+      }
+    ]
+  },
+  {
+    "id": "bali",
+    "name": "Ubud & Bali",
+    "country": "Indonesia",
+    "region": "Asia",
+    "lat": -8.5069,
+    "lng": 115.2625,
+    "tagline": "Emerald rice terraces, jungle sanctuaries, and volcanic sunrises.",
+    "bestSeason": "Apr – Oct",
+    "avgDailyUsd": 75,
+    "rating": 4.7,
+    "tags": [
+      "nature",
+      "relaxed",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg, #0F766E 0%, #065F46 100%)",
+    "image": "/images/dest-bali.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Tegallalang Rice Terrace Walk",
+        "category": "sightseeing",
+        "startTime": "07:00",
+        "endTime": "09:00",
+        "costUsd": 8,
+        "notes": "Soft morning mist and quiet footpaths."
+      },
+      {
+        "title": "Warung Farm-to-Table Lunch",
+        "category": "food",
+        "startTime": "12:30",
+        "endTime": "14:00",
+        "costUsd": 11,
+        "notes": "Nasi campur with fresh tropical juice."
+      },
+      {
+        "title": "Campuhan Ridge Sunset Stroll",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "costUsd": 0,
+        "notes": "Easy 2 km ridge trail surrounded by palms."
+      }
+    ]
+  },
+  {
+    "id": "reykjavik",
+    "name": "Reykjavík",
+    "country": "Iceland",
+    "region": "Europe",
+    "lat": 64.1466,
+    "lng": -21.9426,
+    "tagline": "Geothermal lagoons, black-sand coasts, waterfalls, and aurora skies.",
+    "bestSeason": "Jun – Aug, Sep – Mar",
+    "avgDailyUsd": 195,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg, #0F172A 0%, #0284C7 100%)",
+    "image": "/images/dest-reykjavik.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Golden Circle Loop",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "16:30",
+        "costUsd": 75,
+        "notes": "Þingvellir, Geysir, and Gullfoss waterfall."
+      },
+      {
+        "title": "Geothermal Sky Lagoon Soak",
+        "category": "other",
+        "startTime": "18:00",
+        "endTime": "20:00",
+        "costUsd": 68,
+        "notes": "Ocean-edge infinity pool seven-step ritual."
+      }
+    ]
+  },
+  {
+    "id": "newyork",
+    "name": "New York City",
+    "country": "USA",
+    "region": "Americas",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "tagline": "Skyline parks, neighborhood eateries, iconic museums, and jazz nights.",
+    "bestSeason": "Apr – Jun, Sep – Nov",
+    "avgDailyUsd": 215,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #1E293B 0%, #0369A1 100%)",
+    "image": "/images/dest-newyork.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "High Line & Chelsea Market",
+        "category": "sightseeing",
+        "startTime": "09:30",
+        "endTime": "12:00",
+        "costUsd": 18,
+        "notes": "Elevated rail park ending in artisan food hall."
+      },
+      {
+        "title": "Central Park Loop Walk",
+        "category": "other",
+        "startTime": "14:00",
+        "endTime": "16:00",
+        "costUsd": 0,
+        "notes": "Bethesda Terrace, Bow Bridge, and Reservoir."
+      },
+      {
+        "title": "Brooklyn Bridge Dusk Crossing",
+        "category": "sightseeing",
+        "startTime": "17:30",
+        "endTime": "19:00",
+        "costUsd": 0,
+        "notes": "Walk from DUMBO back toward Manhattan lights."
+      }
+    ]
+  },
+  {
+    "id": "dubai",
+    "name": "Dubai",
+    "country": "UAE",
+    "region": "Middle East",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "tagline": "Futuristic skyline, desert dune sunsets, gold souks, and marina cruises.",
+    "bestSeason": "Nov – Mar",
+    "avgDailyUsd": 165,
+    "rating": 4.8,
+    "tags": [
+      "mixed",
+      "food",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg, #0F1D2B 0%, #D97706 100%)",
+    "image": "/images/dest-dubai.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Burj Khalifa At The Top",
+        "category": "sightseeing",
+        "startTime": "16:30",
+        "endTime": "18:00",
+        "costUsd": 48,
+        "notes": "Reserve sunset slot early."
+      },
+      {
+        "title": "Red Dunes Desert Safari",
+        "category": "sightseeing",
+        "startTime": "15:00",
+        "endTime": "21:00",
+        "costUsd": 62,
+        "notes": "Includes dune drive and BBQ camp dinner."
+      },
+      {
+        "title": "Al Fahidi Historic Creek Abra",
+        "category": "transit",
+        "startTime": "09:30",
+        "endTime": "11:30",
+        "costUsd": 4,
+        "notes": "Cross Dubai Creek to Spice & Gold Souks."
+      }
+    ]
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "region": "Asia",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "tagline": "Biophilic sky gardens, Michelin hawker centres, and waterfront light shows.",
+    "bestSeason": "Feb – Apr, Jul – Oct",
+    "avgDailyUsd": 155,
+    "rating": 4.9,
+    "tags": [
+      "food",
+      "cultural",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg, #0B6E99 0%, #0F766E 100%)",
+    "image": "/images/dest-singapore.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Gardens by the Bay Cloud Forest",
+        "category": "sightseeing",
+        "startTime": "09:30",
+        "endTime": "12:00",
+        "costUsd": 26,
+        "notes": "Indoor waterfall and misty canopy bridge."
+      },
+      {
+        "title": "Maxwell & Lau Pa Sat Hawker Feast",
+        "category": "food",
+        "startTime": "19:00",
+        "endTime": "20:30",
+        "costUsd": 16,
+        "notes": "Chicken rice, satay street, and fresh sugarcane."
+      }
+    ]
+  },
+  {
+    "id": "cairo",
+    "name": "Cairo & Giza",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "tagline": "Ancient pyramids, Nile felucca sails, and bustling Khan el-Khalili lanes.",
+    "bestSeason": "Oct – Apr",
+    "avgDailyUsd": 70,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg, #92400E 0%, #0F1D2B 100%)",
+    "image": "/images/dest-cairo.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Great Pyramids & Sphinx Morning",
+        "category": "sightseeing",
+        "startTime": "08:00",
+        "endTime": "11:30",
+        "costUsd": 22,
+        "notes": "Enter early for clear desert morning light."
+      },
+      {
+        "title": "Grand Egyptian Museum",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "16:00",
+        "costUsd": 25,
+        "notes": "Tutankhamun galleries near Giza plateau."
+      },
+      {
+        "title": "Nile Sunset Felucca Sail",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "costUsd": 12,
+        "notes": "Traditional wooden sailboat glide."
+      }
+    ]
+  },
+  {
+    "id": "capetown",
+    "name": "Cape Town",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "tagline": "Table Mountain cliffs, penguin coves, coastal drives, and vibrant markets.",
+    "bestSeason": "Nov – Mar",
+    "avgDailyUsd": 110,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "adventure",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg, #0369A1 0%, #065F46 100%)",
+    "image": "/images/dest-capetown.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Table Mountain Aerial Cableway",
+        "category": "sightseeing",
+        "startTime": "09:00",
+        "endTime": "11:30",
+        "costUsd": 24,
+        "notes": "Check wind conditions before ascending."
+      },
+      {
+        "title": "Boulders Beach & Cape Point",
+        "category": "other",
+        "startTime": "12:30",
+        "endTime": "17:30",
+        "costUsd": 35,
+        "notes": "Scenic Chapman's Peak Drive loop."
+      }
+    ]
+  },
+  {
+    "id": "sydney",
+    "name": "Sydney",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "tagline": "Harbour sails, oceanfront cliff walks, ferries, and specialty coffee culture.",
+    "bestSeason": "Sep – Nov, Mar – May",
+    "avgDailyUsd": 175,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "relaxed",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #0284C7 0%, #1E3A8A 100%)",
+    "image": "/images/dest-sydney.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Opera House & Circular Quay Ferry",
+        "category": "transit",
+        "startTime": "09:30",
+        "endTime": "12:00",
+        "costUsd": 14,
+        "notes": "Take the Manly ferry for iconic harbour views."
+      },
+      {
+        "title": "Bondi to Coogee Coastal Walk",
+        "category": "other",
+        "startTime": "15:00",
+        "endTime": "17:30",
+        "costUsd": 0,
+        "notes": "6 km turquoise cliffside boardwalk."
+      }
+    ]
+  },
+  {
+    "id": "rio",
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "region": "Americas",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "tagline": "Sugarloaf panoramas, rainforest peaks, samba evenings, and Atlantic bays.",
+    "bestSeason": "May – Oct",
+    "avgDailyUsd": 95,
+    "rating": 4.8,
+    "tags": [
+      "adventure",
+      "nature",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg, #0F766E 0%, #D97706 100%)",
+    "image": "/images/dest-rio.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Christ the Redeemer Morning Train",
+        "category": "sightseeing",
+        "startTime": "08:00",
+        "endTime": "10:30",
+        "costUsd": 26,
+        "notes": "Forest cogwheel climb through Tijuca."
+      },
+      {
+        "title": "Sugarloaf Cable Car Sunset",
+        "category": "sightseeing",
+        "startTime": "16:30",
+        "endTime": "18:30",
+        "costUsd": 32,
+        "notes": "360° Guanabara Bay golden light."
+      }
+    ]
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "tagline": "World-class free museums, royal parks, riverside markets, and West End nights.",
+    "bestSeason": "May – Sep",
+    "avgDailyUsd": 195,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #1E293B 0%, #0B6E99 100%)",
+    "image": "/images/dest-london.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "British Museum & Covent Garden",
+        "category": "sightseeing",
+        "startTime": "10:00",
+        "endTime": "13:00",
+        "costUsd": 0,
+        "notes": "Free timed entry; great lunch stalls nearby."
+      },
+      {
+        "title": "Borough Market Tasting Walk",
+        "category": "food",
+        "startTime": "13:30",
+        "endTime": "15:00",
+        "costUsd": 24,
+        "notes": "Historic food hall south of London Bridge."
+      }
+    ]
+  },
+  {
+    "id": "bangkok",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "region": "Asia",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "tagline": "Gilded river temples, legendary night markets, and sky-high rooftop views.",
+    "bestSeason": "Nov – Feb",
+    "avgDailyUsd": 68,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #D97706 0%, #085476 100%)",
+    "image": "/images/dest-bangkok.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Grand Palace & Wat Arun Boat",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "12:00",
+        "costUsd": 19,
+        "notes": "Chao Phraya express ferry hop."
+      },
+      {
+        "title": "Chinatown Street Food Night",
+        "category": "food",
+        "startTime": "19:00",
+        "endTime": "21:30",
+        "costUsd": 15,
+        "notes": "Yaowarat Michelin bib gourmand stalls."
+      }
+    ]
+  },
+  {
+    "id": "kerala",
+    "name": "Kerala Backwaters",
+    "country": "India",
+    "region": "India",
+    "lat": 9.4981,
+    "lng": 76.3388,
+    "tagline": "Palm-lined Alleppey houseboats, tea hills of Munnar, and spice-rich kitchens.",
+    "bestSeason": "Sep – Mar",
+    "avgDailyUsd": 62,
+    "rating": 4.9,
+    "tags": [
+      "relaxed",
+      "nature",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg, #065F46 0%, #0B6E99 100%)",
+    "image": "/images/dest-kerala.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Alleppey Houseboat Day Cruise",
+        "category": "other",
+        "startTime": "10:00",
+        "endTime": "16:30",
+        "costUsd": 55,
+        "notes": "Includes freshly cooked sadya lunch on board."
+      },
+      {
+        "title": "Fort Kochi Chinese Fishing Nets",
+        "category": "sightseeing",
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "costUsd": 0,
+        "notes": "Golden-hour waterfront stroll & cafés."
+      }
+    ]
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "tagline": "Millennia of piazzas, espresso bars, amphitheatres, and trattoria evenings.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 165,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "food",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg, #B45309 0%, #0F1D2B 100%)",
+    "image": "/images/dest-rome.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Colosseum & Roman Forum",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "12:00",
+        "costUsd": 24,
+        "notes": "Book arena-floor ticket 30 days early."
+      },
+      {
+        "title": "Trastevere Pasta & Gelato Walk",
+        "category": "food",
+        "startTime": "19:00",
+        "endTime": "21:00",
+        "costUsd": 32,
+        "notes": "Cacio e pepe and pistachio gelato."
+      }
+    ]
+  },
+  {
+    "id": "auckland",
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "lat": -45.0312,
+    "lng": 168.6626,
+    "tagline": "Alpine fjords, glacial lakes, canyon trails, and crisp southern-hemisphere air.",
+    "bestSeason": "Dec – Feb, Jun – Aug",
+    "avgDailyUsd": 180,
+    "rating": 4.9,
+    "tags": [
+      "adventure",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg, #085476 0%, #1E293B 100%)",
+    "image": "/images/dest-auckland.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Milford Sound Day Cruise",
+        "category": "sightseeing",
+        "startTime": "07:30",
+        "endTime": "18:00",
+        "costUsd": 115,
+        "notes": "Scenic coach and waterfall fjord cruise."
+      },
+      {
+        "title": "Skyline Gondola & Luge",
+        "category": "other",
+        "startTime": "15:00",
+        "endTime": "17:00",
+        "costUsd": 42,
+        "notes": "Overlooking Lake Wakatipu."
+      }
+    ]
+  },
+  {
+    "id": "istanbul",
+    "name": "Istanbul",
+    "country": "Turkey",
+    "region": "Europe",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "tagline": "Bosphorus ferries crossing two continents, spice bazaars, and domed mosques.",
+    "bestSeason": "Apr – May, Sep – Nov",
+    "avgDailyUsd": 88,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg, #0B6E99 0%, #92400E 100%)",
+    "image": "/images/dest-istanbul.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Hagia Sophia & Blue Mosque",
+        "category": "sightseeing",
+        "startTime": "09:00",
+        "endTime": "11:30",
+        "costUsd": 28,
+        "notes": "Early entry before noon prayer breaks."
+      },
+      {
+        "title": "Bosphorus Sunset Ferry",
+        "category": "transit",
+        "startTime": "17:00",
+        "endTime": "18:45",
+        "costUsd": 6,
+        "notes": "Sail between Karaköy and Kadıköy."
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad",
+    "name": "Ahmedabad",
+    "country": "India",
+    "region": "India",
+    "lat": 23.0225,
+    "lng": 72.5714,
+    "tagline": "UNESCO walled city pols, Sabarmati Riverfront, stepwells, and night street food.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 45,
+    "rating": 4.6,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#0B6E99)",
+    "image": "/images/dest-ahmedabad.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Sabarmati Ashram",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 9,
+        "notes": "Signature highlight in Ahmedabad. Arrive early for calm light."
+      },
+      {
+        "title": "Adalaj Stepwell",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 7,
+        "notes": "Local favorite stop in Ahmedabad, India."
+      },
+      {
+        "title": "Manek Chowk Night Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 8,
+        "notes": "Golden-hour experience to round out your day in Ahmedabad."
+      }
+    ]
+  },
+  {
+    "id": "lucknow",
+    "name": "Lucknow",
+    "country": "India",
+    "region": "India",
+    "lat": 26.8467,
+    "lng": 80.9462,
+    "tagline": "Nawabi domes, intricate chikankari lanes, and royal Awadhi culinary craft.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 42,
+    "rating": 4.6,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#085476)",
+    "image": "/images/dest-lucknow.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Bara Imambara",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 8,
+        "notes": "Signature highlight in Lucknow. Arrive early for calm light."
+      },
+      {
+        "title": "Rumi Darwaza",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 7,
+        "notes": "Local favorite stop in Lucknow, India."
+      },
+      {
+        "title": "Hazratganj & Chowk Food Walk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 8,
+        "notes": "Golden-hour experience to round out your day in Lucknow."
+      }
+    ]
+  },
+  {
+    "id": "mumbai",
+    "name": "Mumbai",
+    "country": "India",
+    "region": "India",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "tagline": "Art Deco promenades, sea breezes, heritage cafés, and electric street culture.",
+    "bestSeason": "Nov – Feb",
+    "avgDailyUsd": 75,
+    "rating": 4.7,
+    "tags": [
+      "food",
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#1E293B)",
+    "image": "/images/dest-mumbai.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Gateway of India",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 15,
+        "notes": "Signature highlight in Mumbai. Arrive early for calm light."
+      },
+      {
+        "title": "Marine Drive Sunset",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 12,
+        "notes": "Local favorite stop in Mumbai, India."
+      },
+      {
+        "title": "Kala Ghoda Art District",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 14,
+        "notes": "Golden-hour experience to round out your day in Mumbai."
+      }
+    ]
+  },
+  {
+    "id": "delhi",
+    "name": "New Delhi",
+    "country": "India",
+    "region": "India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "tagline": "Mughal tombs, leafy Lutyens boulevards, and vibrant Old Delhi spice bazaars.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 55,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#1E3A5F)",
+    "image": "/images/dest-delhi.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Humayun's Tomb",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 11,
+        "notes": "Signature highlight in New Delhi. Arrive early for calm light."
+      },
+      {
+        "title": "Qutub Minar",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 9,
+        "notes": "Local favorite stop in New Delhi, India."
+      },
+      {
+        "title": "Chandni Chowk Walk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 10,
+        "notes": "Golden-hour experience to round out your day in New Delhi."
+      }
+    ]
+  },
+  {
+    "id": "agra",
+    "name": "Agra",
+    "country": "India",
+    "region": "India",
+    "lat": 27.1767,
+    "lng": 78.0081,
+    "tagline": "Marble wonder along the Yamuna, red sandstone forts, and sunrise gardens.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 48,
+    "rating": 4.9,
+    "tags": [
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#D97706,#0F1D2B)",
+    "image": "/images/dest-agra.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Taj Mahal Sunrise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Agra. Arrive early for calm light."
+      },
+      {
+        "title": "Agra Fort",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Agra, India."
+      },
+      {
+        "title": "Mehtab Bagh River View",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Agra."
+      }
+    ]
+  },
+  {
+    "id": "varanasi",
+    "name": "Varanasi",
+    "country": "India",
+    "region": "India",
+    "lat": 25.3176,
+    "lng": 82.9739,
+    "tagline": "Ancient river ghats, twilight Ganga Aarti lamps, and timeless wooden boat glides.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 40,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#071524)",
+    "image": "/images/dest-varanasi.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Dashashwamedh Ganga Aarti",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 8,
+        "notes": "Signature highlight in Varanasi. Arrive early for calm light."
+      },
+      {
+        "title": "Sunrise Boat Ride",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 6,
+        "notes": "Local favorite stop in Varanasi, India."
+      },
+      {
+        "title": "Sarnath Stupa",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 7,
+        "notes": "Golden-hour experience to round out your day in Varanasi."
+      }
+    ]
+  },
+  {
+    "id": "amritsar",
+    "name": "Amritsar",
+    "country": "India",
+    "region": "India",
+    "lat": 31.634,
+    "lng": 74.8723,
+    "tagline": "Glowing gilded shrine reflections, heartfelt hospitality, and crispy kulchas.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 42,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#D97706,#085476)",
+    "image": "/images/dest-amritsar.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Golden Temple Dawn",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 8,
+        "notes": "Signature highlight in Amritsar. Arrive early for calm light."
+      },
+      {
+        "title": "Partition Museum",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 7,
+        "notes": "Local favorite stop in Amritsar, India."
+      },
+      {
+        "title": "Wagah Border Ceremony",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 8,
+        "notes": "Golden-hour experience to round out your day in Amritsar."
+      }
+    ]
+  },
+  {
+    "id": "jodhpur",
+    "name": "Jodhpur",
+    "country": "India",
+    "region": "India",
+    "lat": 26.2389,
+    "lng": 73.0243,
+    "tagline": "Indigo lanes cascading beneath the towering battlements of Mehrangarh Fort.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 54,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#1D4ED8,#0B6E99)",
+    "image": "/images/dest-jodhpur.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Mehrangarh Fort",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 11,
+        "notes": "Signature highlight in Jodhpur. Arrive early for calm light."
+      },
+      {
+        "title": "Blue City Walk",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 9,
+        "notes": "Local favorite stop in Jodhpur, India."
+      },
+      {
+        "title": "Clock Tower Spice Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 10,
+        "notes": "Golden-hour experience to round out your day in Jodhpur."
+      }
+    ]
+  },
+  {
+    "id": "jaisalmer",
+    "name": "Jaisalmer",
+    "country": "India",
+    "region": "India",
+    "lat": 26.9157,
+    "lng": 70.9083,
+    "tagline": "Living honey-gold sandstone citadel overlooking sweeping Thar Desert dunes.",
+    "bestSeason": "Nov – Feb",
+    "avgDailyUsd": 56,
+    "rating": 4.8,
+    "tags": [
+      "adventure",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#78350F)",
+    "image": "/images/dest-jaisalmer.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Jaisalmer Fort",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 11,
+        "notes": "Signature highlight in Jaisalmer. Arrive early for calm light."
+      },
+      {
+        "title": "Patwon Ki Haveli",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 9,
+        "notes": "Local favorite stop in Jaisalmer, India."
+      },
+      {
+        "title": "Sam Sand Dunes Sunset",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 10,
+        "notes": "Golden-hour experience to round out your day in Jaisalmer."
+      }
+    ]
+  },
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh",
+    "country": "India",
+    "region": "India",
+    "lat": 30.0869,
+    "lng": 78.2676,
+    "tagline": "Emerald Himalayan Ganges, suspension bridges, white-water rapids, and riverside cafés.",
+    "bestSeason": "Sep – Nov, Feb – May",
+    "avgDailyUsd": 44,
+    "rating": 4.8,
+    "tags": [
+      "adventure",
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0F766E,#0B6E99)",
+    "image": "/images/dest-rishikesh.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "River Rafting Stretch",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 9,
+        "notes": "Signature highlight in Rishikesh. Arrive early for calm light."
+      },
+      {
+        "title": "Triveni Ghat Aarti",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 7,
+        "notes": "Local favorite stop in Rishikesh, India."
+      },
+      {
+        "title": "Neer Garh Waterfall",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 8,
+        "notes": "Golden-hour experience to round out your day in Rishikesh."
+      }
+    ]
+  },
+  {
+    "id": "manali",
+    "name": "Manali",
+    "country": "India",
+    "region": "India",
+    "lat": 32.2432,
+    "lng": 77.1892,
+    "tagline": "Cedar forests, snow-rimmed valleys, high passes, and cozy timber cafés.",
+    "bestSeason": "Mar – Jun, Dec – Feb",
+    "avgDailyUsd": 52,
+    "rating": 4.7,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0369A1,#065F46)",
+    "image": "/images/dest-manali.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Solang Valley",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Manali. Arrive early for calm light."
+      },
+      {
+        "title": "Old Manali Walk",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Manali, India."
+      },
+      {
+        "title": "Atal Tunnel & Sissu",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Manali."
+      }
+    ]
+  },
+  {
+    "id": "shimla",
+    "name": "Shimla",
+    "country": "India",
+    "region": "India",
+    "lat": 31.1048,
+    "lng": 77.1734,
+    "tagline": "Colonial ridge promenades, heritage toy train curves, and misty deodar slopes.",
+    "bestSeason": "Mar – Jun, Dec – Jan",
+    "avgDailyUsd": 50,
+    "rating": 4.6,
+    "tags": [
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#334155)",
+    "image": "/images/dest-shimla.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "The Ridge & Mall Road",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Shimla. Arrive early for calm light."
+      },
+      {
+        "title": "Jakhoo Temple",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Shimla, India."
+      },
+      {
+        "title": "Kalka–Shimla Toy Train",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Shimla."
+      }
+    ]
+  },
+  {
+    "id": "darjeeling",
+    "name": "Darjeeling",
+    "country": "India",
+    "region": "India",
+    "lat": 27.041,
+    "lng": 88.2663,
+    "tagline": "Misty emerald tea gardens with glowing Kanchenjunga sunrise panoramas.",
+    "bestSeason": "Oct – Dec, Mar – May",
+    "avgDailyUsd": 48,
+    "rating": 4.7,
+    "tags": [
+      "nature",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#065F46,#0B6E99)",
+    "image": "/images/dest-darjeeling.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Tiger Hill Sunrise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Darjeeling. Arrive early for calm light."
+      },
+      {
+        "title": "Happy Valley Tea Estate",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Darjeeling, India."
+      },
+      {
+        "title": "Batasia Loop",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Darjeeling."
+      }
+    ]
+  },
+  {
+    "id": "gangtok",
+    "name": "Gangtok",
+    "country": "India",
+    "region": "India",
+    "lat": 27.3389,
+    "lng": 88.6065,
+    "tagline": "Cloud-kissed Sikkim monasteries, glacial Tsomgo Lake, and spotless mountain towns.",
+    "bestSeason": "Mar – May, Oct – Dec",
+    "avgDailyUsd": 52,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#065F46)",
+    "image": "/images/dest-gangtok.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Tsomgo Glacial Lake",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Gangtok. Arrive early for calm light."
+      },
+      {
+        "title": "Rumtek Monastery",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Gangtok, India."
+      },
+      {
+        "title": "MG Marg Evening Walk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Gangtok."
+      }
+    ]
+  },
+  {
+    "id": "shillong",
+    "name": "Shillong & Cherrapunji",
+    "country": "India",
+    "region": "India",
+    "lat": 25.5788,
+    "lng": 91.8933,
+    "tagline": "Living root bridges, crystalline Dawki rivers, and thundering canyon waterfalls.",
+    "bestSeason": "Oct – Apr",
+    "avgDailyUsd": 50,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#065F46,#085476)",
+    "image": "/images/dest-shillong.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Living Root Bridges",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Shillong & Cherrapunji. Arrive early for calm light."
+      },
+      {
+        "title": "Dawki Umngot River",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Shillong & Cherrapunji, India."
+      },
+      {
+        "title": "Nohkalikai Falls",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Shillong & Cherrapunji."
+      }
+    ]
+  },
+  {
+    "id": "mysuru",
+    "name": "Mysuru",
+    "country": "India",
+    "region": "India",
+    "lat": 12.2958,
+    "lng": 76.6394,
+    "tagline": "Illuminated royal palace courtyards, fragrant sandalwood markets, and silk looms.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 40,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#0F766E)",
+    "image": "/images/dest-mysuru.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Mysore Palace",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 8,
+        "notes": "Signature highlight in Mysuru. Arrive early for calm light."
+      },
+      {
+        "title": "Chamundi Hill View",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 6,
+        "notes": "Local favorite stop in Mysuru, India."
+      },
+      {
+        "title": "Devaraja Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 7,
+        "notes": "Golden-hour experience to round out your day in Mysuru."
+      }
+    ]
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "country": "India",
+    "region": "India",
+    "lat": 15.335,
+    "lng": 76.46,
+    "tagline": "Surreal boulder hills dotted with sunlit Vijayanagara stone chariots and shrines.",
+    "bestSeason": "Oct – Feb",
+    "avgDailyUsd": 38,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#0369A1)",
+    "image": "/images/dest-hampi.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Vittala Stone Chariot",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 8,
+        "notes": "Signature highlight in Hampi. Arrive early for calm light."
+      },
+      {
+        "title": "Virupaksha Temple",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 6,
+        "notes": "Local favorite stop in Hampi, India."
+      },
+      {
+        "title": "Matanga Hill Sunrise",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 7,
+        "notes": "Golden-hour experience to round out your day in Hampi."
+      }
+    ]
+  },
+  {
+    "id": "bengaluru",
+    "name": "Bengaluru",
+    "country": "India",
+    "region": "India",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "tagline": "Banyan-canopy parks, specialty coffee roasters, breweries, and tech energy.",
+    "bestSeason": "Oct – Feb",
+    "avgDailyUsd": 62,
+    "rating": 4.6,
+    "tags": [
+      "food",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#0F766E,#1E293B)",
+    "image": "/images/dest-bengaluru.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Lalbagh Botanical Garden",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 12,
+        "notes": "Signature highlight in Bengaluru. Arrive early for calm light."
+      },
+      {
+        "title": "Cubbon Park Morning",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 10,
+        "notes": "Local favorite stop in Bengaluru, India."
+      },
+      {
+        "title": "Indiranagar Café Crawl",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 11,
+        "notes": "Golden-hour experience to round out your day in Bengaluru."
+      }
+    ]
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad",
+    "country": "India",
+    "region": "India",
+    "lat": 17.385,
+    "lng": 78.4867,
+    "tagline": "Charminar minarets, pearl bazaars, colossal hilltop forts, and saffron biryani.",
+    "bestSeason": "Oct – Feb",
+    "avgDailyUsd": 50,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#92400E)",
+    "image": "/images/dest-hyderabad.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Charminar & Laad Bazaar",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Hyderabad. Arrive early for calm light."
+      },
+      {
+        "title": "Golconda Fort",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Hyderabad, India."
+      },
+      {
+        "title": "Hussain Sagar Evening",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Hyderabad."
+      }
+    ]
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "country": "India",
+    "region": "India",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "tagline": "Dravidian temple towers, filter coffee mornings, Marina Beach breeze, and Carnatic arts.",
+    "bestSeason": "Nov – Feb",
+    "avgDailyUsd": 48,
+    "rating": 4.5,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#B45309)",
+    "image": "/images/dest-chennai.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Kapaleeshwarar Temple",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Chennai. Arrive early for calm light."
+      },
+      {
+        "title": "Marina Beach Sunrise",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Chennai, India."
+      },
+      {
+        "title": "Mahabalipuram Coast",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Chennai."
+      }
+    ]
+  },
+  {
+    "id": "kolkata",
+    "name": "Kolkata",
+    "country": "India",
+    "region": "India",
+    "lat": 22.5726,
+    "lng": 88.3639,
+    "tagline": "Victorian marble halls, heritage trams, Hooghly ferries, and celebrated sweet shops.",
+    "bestSeason": "Oct – Feb",
+    "avgDailyUsd": 44,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#1E3A5F,#B45309)",
+    "image": "/images/dest-kolkata.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Victoria Memorial",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 9,
+        "notes": "Signature highlight in Kolkata. Arrive early for calm light."
+      },
+      {
+        "title": "Howrah Bridge Ferry",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 7,
+        "notes": "Local favorite stop in Kolkata, India."
+      },
+      {
+        "title": "Park Street Classics",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 8,
+        "notes": "Golden-hour experience to round out your day in Kolkata."
+      }
+    ]
+  },
+  {
+    "id": "pondicherry",
+    "name": "Puducherry",
+    "country": "India",
+    "region": "India",
+    "lat": 11.9416,
+    "lng": 79.8083,
+    "tagline": "Mustard-yellow French Quarter villas, bougainvillea walls, and calm coastal cafés.",
+    "bestSeason": "Oct – Mar",
+    "avgDailyUsd": 52,
+    "rating": 4.7,
+    "tags": [
+      "relaxed",
+      "food",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#D97706,#0284C7)",
+    "image": "/images/dest-pondicherry.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "White Town Walk",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Puducherry. Arrive early for calm light."
+      },
+      {
+        "title": "Rock Beach Sunrise",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Puducherry, India."
+      },
+      {
+        "title": "Auroville Matrimandir",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Puducherry."
+      }
+    ]
+  },
+  {
+    "id": "andaman",
+    "name": "Andaman Islands",
+    "country": "India",
+    "region": "India",
+    "lat": 11.6234,
+    "lng": 92.7265,
+    "tagline": "Powdery white sands, coral reefs, emerald mangroves, and luminous turquoise bays.",
+    "bestSeason": "Nov – Apr",
+    "avgDailyUsd": 84,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "relaxed",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#0D9488)",
+    "image": "/images/dest-andaman.jpg",
+    "suggestedDays": 5,
+    "highlights": [
+      {
+        "title": "Radhanagar Beach",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 17,
+        "notes": "Signature highlight in Andaman Islands. Arrive early for calm light."
+      },
+      {
+        "title": "Elephant Beach Snorkel",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 13,
+        "notes": "Local favorite stop in Andaman Islands, India."
+      },
+      {
+        "title": "Neil Island Sunset",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 15,
+        "notes": "Golden-hour experience to round out your day in Andaman Islands."
+      }
+    ]
+  },
+  {
+    "id": "rann-of-kutch",
+    "name": "Rann of Kutch",
+    "country": "India",
+    "region": "India",
+    "lat": 23.7337,
+    "lng": 69.8597,
+    "tagline": "Infinite moonlit white salt desert, mirror-embroidery crafts, and folk music skies.",
+    "bestSeason": "Nov – Feb",
+    "avgDailyUsd": 68,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#0F1D2B,#0284C7)",
+    "image": "/images/dest-rann-of-kutch.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "White Desert Full Moon",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 14,
+        "notes": "Signature highlight in Rann of Kutch. Arrive early for calm light."
+      },
+      {
+        "title": "Kalo Dungar Viewpoint",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 11,
+        "notes": "Local favorite stop in Rann of Kutch, India."
+      },
+      {
+        "title": "Bhujodi Artisan Village",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 12,
+        "notes": "Golden-hour experience to round out your day in Rann of Kutch."
+      }
+    ]
+  },
+  {
+    "id": "osaka",
+    "name": "Osaka",
+    "country": "Japan",
+    "region": "Asia",
+    "lat": 34.6937,
+    "lng": 135.5023,
+    "tagline": "Glowing Dotonbori canals, feudal castles, and Japan's friendliest street-food scene.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 130,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#0F1D2B,#D97706)",
+    "image": "/images/dest-osaka.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Osaka Castle Park",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 26,
+        "notes": "Signature highlight in Osaka. Arrive early for calm light."
+      },
+      {
+        "title": "Dotonbori Neon Walk",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 21,
+        "notes": "Local favorite stop in Osaka, Japan."
+      },
+      {
+        "title": "Kuromon Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 23,
+        "notes": "Golden-hour experience to round out your day in Osaka."
+      }
+    ]
+  },
+  {
+    "id": "seoul",
+    "name": "Seoul",
+    "country": "South Korea",
+    "region": "Asia",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "tagline": "Joseon palaces beside indie design cafés, mountain trails, and sizzling night markets.",
+    "bestSeason": "Apr – May, Sep – Nov",
+    "avgDailyUsd": 125,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#1E3A8A,#0B6E99)",
+    "image": "/images/dest-seoul.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Gyeongbokgung Palace",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 25,
+        "notes": "Signature highlight in Seoul. Arrive early for calm light."
+      },
+      {
+        "title": "Bukchon Hanok Village",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 20,
+        "notes": "Local favorite stop in Seoul, South Korea."
+      },
+      {
+        "title": "Myeongdong Night Food",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 23,
+        "notes": "Golden-hour experience to round out your day in Seoul."
+      }
+    ]
+  },
+  {
+    "id": "hongkong",
+    "name": "Hong Kong",
+    "country": "China",
+    "region": "Asia",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "tagline": "Vertical harbour skylines, Star Ferry crossings, lush peaks, and dim sum legends.",
+    "bestSeason": "Oct – Dec",
+    "avgDailyUsd": 145,
+    "rating": 4.7,
+    "tags": [
+      "food",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#0F172A)",
+    "image": "/images/dest-hongkong.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Victoria Peak Tram",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 29,
+        "notes": "Signature highlight in Hong Kong. Arrive early for calm light."
+      },
+      {
+        "title": "Star Ferry Sunset",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 23,
+        "notes": "Local favorite stop in Hong Kong, China."
+      },
+      {
+        "title": "Central Dim Sum",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 26,
+        "notes": "Golden-hour experience to round out your day in Hong Kong."
+      }
+    ]
+  },
+  {
+    "id": "taipei",
+    "name": "Taipei",
+    "country": "Taiwan",
+    "region": "Asia",
+    "lat": 25.033,
+    "lng": 121.5654,
+    "tagline": "World-class night markets, misty mountain tea houses, and warm coastal escapes.",
+    "bestSeason": "Oct – Apr",
+    "avgDailyUsd": 105,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0F766E,#0B6E99)",
+    "image": "/images/dest-taipei.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Taipei 101 View",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 21,
+        "notes": "Signature highlight in Taipei. Arrive early for calm light."
+      },
+      {
+        "title": "Jiufen Lantern Hill",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 17,
+        "notes": "Local favorite stop in Taipei, Taiwan."
+      },
+      {
+        "title": "Raohe Night Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 19,
+        "notes": "Golden-hour experience to round out your day in Taipei."
+      }
+    ]
+  },
+  {
+    "id": "hanoi",
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "region": "Asia",
+    "lat": 21.0278,
+    "lng": 105.8342,
+    "tagline": "Tree-lined lakes, egg coffee balconies, French facades, and bustling Old Quarter alleys.",
+    "bestSeason": "Oct – Apr",
+    "avgDailyUsd": 52,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#065F46,#B45309)",
+    "image": "/images/dest-hanoi.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Hoan Kiem Lake Dawn",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Hanoi. Arrive early for calm light."
+      },
+      {
+        "title": "Old Quarter Food Tour",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Hanoi, Vietnam."
+      },
+      {
+        "title": "Temple of Literature",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Hanoi."
+      }
+    ]
+  },
+  {
+    "id": "halong",
+    "name": "Ha Long Bay",
+    "country": "Vietnam",
+    "region": "Asia",
+    "lat": 20.9101,
+    "lng": 107.1839,
+    "tagline": "Emerald karst waters weaving past thousands of misty limestone islets.",
+    "bestSeason": "Oct – Apr",
+    "avgDailyUsd": 95,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#0D9488,#085476)",
+    "image": "/images/dest-halong.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Overnight Bay Cruise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 19,
+        "notes": "Signature highlight in Ha Long Bay. Arrive early for calm light."
+      },
+      {
+        "title": "Limestone Cave Kayak",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 15,
+        "notes": "Local favorite stop in Ha Long Bay, Vietnam."
+      },
+      {
+        "title": "Ti Top Sunrise",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 17,
+        "notes": "Golden-hour experience to round out your day in Ha Long Bay."
+      }
+    ]
+  },
+  {
+    "id": "chiangmai",
+    "name": "Chiang Mai",
+    "country": "Thailand",
+    "region": "Asia",
+    "lat": 18.7883,
+    "lng": 98.9853,
+    "tagline": "Lantern-lit northern temples, misty jungle hills, night bazaars, and slow cafés.",
+    "bestSeason": "Nov – Feb",
+    "avgDailyUsd": 56,
+    "rating": 4.8,
+    "tags": [
+      "relaxed",
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#0F766E,#D97706)",
+    "image": "/images/dest-chiangmai.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Doi Suthep Temple",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 11,
+        "notes": "Signature highlight in Chiang Mai. Arrive early for calm light."
+      },
+      {
+        "title": "Sunday Walking Street",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 9,
+        "notes": "Local favorite stop in Chiang Mai, Thailand."
+      },
+      {
+        "title": "Thai Cooking Class",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 10,
+        "notes": "Golden-hour experience to round out your day in Chiang Mai."
+      }
+    ]
+  },
+  {
+    "id": "phuket",
+    "name": "Phuket & Krabi",
+    "country": "Thailand",
+    "region": "Asia",
+    "lat": 7.8804,
+    "lng": 98.3923,
+    "tagline": "Dramatic limestone sea cliffs, longtail island hops, and golden Andaman sunsets.",
+    "bestSeason": "Nov – Apr",
+    "avgDailyUsd": 88,
+    "rating": 4.7,
+    "tags": [
+      "relaxed",
+      "adventure",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#0D9488)",
+    "image": "/images/dest-phuket.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Phi Phi Island Boat",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 18,
+        "notes": "Signature highlight in Phuket & Krabi. Arrive early for calm light."
+      },
+      {
+        "title": "Old Phuket Town",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 14,
+        "notes": "Local favorite stop in Phuket & Krabi, Thailand."
+      },
+      {
+        "title": "Promthep Cape Sunset",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 16,
+        "notes": "Golden-hour experience to round out your day in Phuket & Krabi."
+      }
+    ]
+  },
+  {
+    "id": "kualalumpur",
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "region": "Asia",
+    "lat": 3.139,
+    "lng": 101.6869,
+    "tagline": "Twin steel spires, limestone temple caves, and irresistible night-market variety.",
+    "bestSeason": "May – Jul, Dec – Feb",
+    "avgDailyUsd": 78,
+    "rating": 4.7,
+    "tags": [
+      "food",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#1E293B)",
+    "image": "/images/dest-kualalumpur.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Petronas Towers",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 16,
+        "notes": "Signature highlight in Kuala Lumpur. Arrive early for calm light."
+      },
+      {
+        "title": "Batu Caves Steps",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 12,
+        "notes": "Local favorite stop in Kuala Lumpur, Malaysia."
+      },
+      {
+        "title": "Jalan Alor Night Food",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 14,
+        "notes": "Golden-hour experience to round out your day in Kuala Lumpur."
+      }
+    ]
+  },
+  {
+    "id": "penang",
+    "name": "Penang",
+    "country": "Malaysia",
+    "region": "Asia",
+    "lat": 5.4164,
+    "lng": 100.3327,
+    "tagline": "Street-art shophouses, heritage clan jetties, and legendary hawker noodle stalls.",
+    "bestSeason": "Dec – Mar",
+    "avgDailyUsd": 62,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#B45309)",
+    "image": "/images/dest-penang.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "George Town Murals",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 12,
+        "notes": "Signature highlight in Penang. Arrive early for calm light."
+      },
+      {
+        "title": "Penang Hill Tram",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 10,
+        "notes": "Local favorite stop in Penang, Malaysia."
+      },
+      {
+        "title": "Hawker Feast",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 11,
+        "notes": "Golden-hour experience to round out your day in Penang."
+      }
+    ]
+  },
+  {
+    "id": "siemreap",
+    "name": "Siem Reap",
+    "country": "Cambodia",
+    "region": "Asia",
+    "lat": 13.3633,
+    "lng": 103.8564,
+    "tagline": "Moss-draped jungle temples rising into blazing rose-gold dawn skies.",
+    "bestSeason": "Nov – Mar",
+    "avgDailyUsd": 60,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#065F46)",
+    "image": "/images/dest-siemreap.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Angkor Wat Sunrise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 12,
+        "notes": "Signature highlight in Siem Reap. Arrive early for calm light."
+      },
+      {
+        "title": "Ta Prohm Roots",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 10,
+        "notes": "Local favorite stop in Siem Reap, Cambodia."
+      },
+      {
+        "title": "Bayon Faces",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 11,
+        "notes": "Golden-hour experience to round out your day in Siem Reap."
+      }
+    ]
+  },
+  {
+    "id": "maldives",
+    "name": "Maldives",
+    "country": "Maldives",
+    "region": "Asia",
+    "lat": 4.1755,
+    "lng": 73.5093,
+    "tagline": "Glass-clear coral lagoons, overwater sun decks, and glowing Indian Ocean sunsets.",
+    "bestSeason": "Nov – Apr",
+    "avgDailyUsd": 260,
+    "rating": 4.9,
+    "tags": [
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#14B8A6)",
+    "image": "/images/dest-maldives.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Coral Reef Snorkel",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 52,
+        "notes": "Signature highlight in Maldives. Arrive early for calm light."
+      },
+      {
+        "title": "Sandbank Cruise",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 42,
+        "notes": "Local favorite stop in Maldives, Maldives."
+      },
+      {
+        "title": "Bioluminescent Shore",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 47,
+        "notes": "Golden-hour experience to round out your day in Maldives."
+      }
+    ]
+  },
+  {
+    "id": "colombo",
+    "name": "Colombo & Galle",
+    "country": "Sri Lanka",
+    "region": "Asia",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "tagline": "Colonial coastal forts, spice markets, train rides through tea hills, and warm surf.",
+    "bestSeason": "Dec – Apr",
+    "avgDailyUsd": 68,
+    "rating": 4.7,
+    "tags": [
+      "relaxed",
+      "cultural",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#0F766E)",
+    "image": "/images/dest-colombo.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Galle Fort Ramparts",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 14,
+        "notes": "Signature highlight in Colombo & Galle. Arrive early for calm light."
+      },
+      {
+        "title": "Galle Face Sunset",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 11,
+        "notes": "Local favorite stop in Colombo & Galle, Sri Lanka."
+      },
+      {
+        "title": "Lotus Tower",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 12,
+        "notes": "Golden-hour experience to round out your day in Colombo & Galle."
+      }
+    ]
+  },
+  {
+    "id": "kathmandu",
+    "name": "Kathmandu",
+    "country": "Nepal",
+    "region": "Asia",
+    "lat": 27.7172,
+    "lng": 85.324,
+    "tagline": "Prayer flags above brick courtyards, ancient stupas, and Himalayan trekking lore.",
+    "bestSeason": "Oct – Nov, Mar – Apr",
+    "avgDailyUsd": 48,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#0F1D2B)",
+    "image": "/images/dest-kathmandu.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Boudhanath Stupa",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 10,
+        "notes": "Signature highlight in Kathmandu. Arrive early for calm light."
+      },
+      {
+        "title": "Swayambhunath Hill",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 8,
+        "notes": "Local favorite stop in Kathmandu, Nepal."
+      },
+      {
+        "title": "Bhaktapur Square",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 9,
+        "notes": "Golden-hour experience to round out your day in Kathmandu."
+      }
+    ]
+  },
+  {
+    "id": "pokhara",
+    "name": "Pokhara",
+    "country": "Nepal",
+    "region": "Asia",
+    "lat": 28.2096,
+    "lng": 83.9856,
+    "tagline": "Tranquil Phewa Lake mirroring razor-sharp Annapurna peaks in morning calm.",
+    "bestSeason": "Oct – Nov, Mar – Apr",
+    "avgDailyUsd": 44,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "relaxed",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#0D9488)",
+    "image": "/images/dest-pokhara.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Sarangkot Sunrise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 9,
+        "notes": "Signature highlight in Pokhara. Arrive early for calm light."
+      },
+      {
+        "title": "Phewa Lake Boat",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 7,
+        "notes": "Local favorite stop in Pokhara, Nepal."
+      },
+      {
+        "title": "World Peace Pagoda",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 8,
+        "notes": "Golden-hour experience to round out your day in Pokhara."
+      }
+    ]
+  },
+  {
+    "id": "manila",
+    "name": "Palawan",
+    "country": "Philippines",
+    "region": "Asia",
+    "lat": 11.1949,
+    "lng": 119.4013,
+    "tagline": "Cathedral-like lagoons in El Nido framed by sapphire sea and sheer karst cliffs.",
+    "bestSeason": "Nov – May",
+    "avgDailyUsd": 82,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#065F46)",
+    "image": "/images/dest-manila.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Big Lagoon Kayak",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 16,
+        "notes": "Signature highlight in Palawan. Arrive early for calm light."
+      },
+      {
+        "title": "Nacpan Beach",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 13,
+        "notes": "Local favorite stop in Palawan, Philippines."
+      },
+      {
+        "title": "Island Hopping Tour",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 15,
+        "notes": "Golden-hour experience to round out your day in Palawan."
+      }
+    ]
+  },
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 41.3874,
+    "lng": 2.1686,
+    "tagline": "Sculptural Gaudí spires, sunlit Mediterranean beaches, and late-night tapas bars.",
+    "bestSeason": "May – Jun, Sep – Oct",
+    "avgDailyUsd": 160,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "food",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#D97706,#0B6E99)",
+    "image": "/images/dest-barcelona.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Sagrada Família",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 32,
+        "notes": "Signature highlight in Barcelona. Arrive early for calm light."
+      },
+      {
+        "title": "Park Güell",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 26,
+        "notes": "Local favorite stop in Barcelona, Spain."
+      },
+      {
+        "title": "Gothic Quarter Walk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 29,
+        "notes": "Golden-hour experience to round out your day in Barcelona."
+      }
+    ]
+  },
+  {
+    "id": "madrid",
+    "name": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "tagline": "Golden-hour plazas, Prado masterpieces, leafy Retiro rowing lakes, and lively nights.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 148,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#1E293B)",
+    "image": "/images/dest-madrid.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Prado Museum",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 30,
+        "notes": "Signature highlight in Madrid. Arrive early for calm light."
+      },
+      {
+        "title": "Retiro Park",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 24,
+        "notes": "Local favorite stop in Madrid, Spain."
+      },
+      {
+        "title": "Plaza Mayor",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 27,
+        "notes": "Golden-hour experience to round out your day in Madrid."
+      }
+    ]
+  },
+  {
+    "id": "seville",
+    "name": "Seville",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 37.3891,
+    "lng": -5.9845,
+    "tagline": "Orange-blossom courtyards, ornate Moorish arches, flamenco rhythm, and tiled plazas.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 125,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "relaxed",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#D97706,#7C2D12)",
+    "image": "/images/dest-seville.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Real Alcázar",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 25,
+        "notes": "Signature highlight in Seville. Arrive early for calm light."
+      },
+      {
+        "title": "Plaza de España",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 20,
+        "notes": "Local favorite stop in Seville, Spain."
+      },
+      {
+        "title": "Triana Tapas",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 23,
+        "notes": "Golden-hour experience to round out your day in Seville."
+      }
+    ]
+  },
+  {
+    "id": "amsterdam",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "tagline": "Gabled canal rings, bicycle mornings, Dutch masters, and floating flower markets.",
+    "bestSeason": "Apr – May, Sep",
+    "avgDailyUsd": 180,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#D97706)",
+    "image": "/images/dest-amsterdam.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Rijksmuseum",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 36,
+        "notes": "Signature highlight in Amsterdam. Arrive early for calm light."
+      },
+      {
+        "title": "Jordaan Canal Cruise",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 29,
+        "notes": "Local favorite stop in Amsterdam, Netherlands."
+      },
+      {
+        "title": "Vondelpark Ride",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 32,
+        "notes": "Golden-hour experience to round out your day in Amsterdam."
+      }
+    ]
+  },
+  {
+    "id": "venice",
+    "name": "Venice",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 45.4408,
+    "lng": 12.3155,
+    "tagline": "Car-free marble canals, sunlit stone bridges, pastel lagoons, and quiet dusk alleys.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 190,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#B45309)",
+    "image": "/images/dest-venice.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Grand Canal Vaporetto",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 38,
+        "notes": "Signature highlight in Venice. Arrive early for calm light."
+      },
+      {
+        "title": "St. Mark's Square",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 30,
+        "notes": "Local favorite stop in Venice, Italy."
+      },
+      {
+        "title": "Burano Island",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 34,
+        "notes": "Golden-hour experience to round out your day in Venice."
+      }
+    ]
+  },
+  {
+    "id": "florence",
+    "name": "Florence",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "tagline": "Terracotta Renaissance domes, Tuscan hills, artisan leather, and golden river bridges.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 165,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#1E3A5F)",
+    "image": "/images/dest-florence.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Duomo Climb",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 33,
+        "notes": "Signature highlight in Florence. Arrive early for calm light."
+      },
+      {
+        "title": "Uffizi Gallery",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 26,
+        "notes": "Local favorite stop in Florence, Italy."
+      },
+      {
+        "title": "Piazzale Michelangelo",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 30,
+        "notes": "Golden-hour experience to round out your day in Florence."
+      }
+    ]
+  },
+  {
+    "id": "amalfi",
+    "name": "Amalfi Coast",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 40.6333,
+    "lng": 14.6029,
+    "tagline": "Cliff-clinging lemon villages tumbling into luminous Tyrrhenian blue.",
+    "bestSeason": "May – Jun, Sep",
+    "avgDailyUsd": 215,
+    "rating": 4.9,
+    "tags": [
+      "relaxed",
+      "nature",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#D97706)",
+    "image": "/images/dest-amalfi.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Positano Cliff View",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 43,
+        "notes": "Signature highlight in Amalfi Coast. Arrive early for calm light."
+      },
+      {
+        "title": "Ravello Gardens",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 34,
+        "notes": "Local favorite stop in Amalfi Coast, Italy."
+      },
+      {
+        "title": "Coastal Ferry",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 39,
+        "notes": "Golden-hour experience to round out your day in Amalfi Coast."
+      }
+    ]
+  },
+  {
+    "id": "milan",
+    "name": "Milan",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 45.4642,
+    "lng": 9.19,
+    "tagline": "Gothic marble lace, design ateliers, aperitivo canals, and alpine day trips.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 175,
+    "rating": 4.6,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#1E293B,#0B6E99)",
+    "image": "/images/dest-milan.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Duomo Rooftop",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 35,
+        "notes": "Signature highlight in Milan. Arrive early for calm light."
+      },
+      {
+        "title": "Galleria Vittorio Emanuele",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 28,
+        "notes": "Local favorite stop in Milan, Italy."
+      },
+      {
+        "title": "Navigli Dusk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 32,
+        "notes": "Golden-hour experience to round out your day in Milan."
+      }
+    ]
+  },
+  {
+    "id": "prague",
+    "name": "Prague",
+    "country": "Czechia",
+    "region": "Europe",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "tagline": "Fairy-tale red roofs, medieval castle spires, riverside bridges, and cozy brasseries.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 112,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#085476)",
+    "image": "/images/dest-prague.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Charles Bridge Dawn",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 22,
+        "notes": "Signature highlight in Prague. Arrive early for calm light."
+      },
+      {
+        "title": "Prague Castle",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 18,
+        "notes": "Local favorite stop in Prague, Czechia."
+      },
+      {
+        "title": "Astronomical Clock",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 20,
+        "notes": "Golden-hour experience to round out your day in Prague."
+      }
+    ]
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna",
+    "country": "Austria",
+    "region": "Europe",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "tagline": "Imperial palaces, grand coffeehouses, symphony halls, and leafy ring boulevards.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 158,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#1E3A5F,#B45309)",
+    "image": "/images/dest-vienna.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Schönbrunn Palace",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 32,
+        "notes": "Signature highlight in Vienna. Arrive early for calm light."
+      },
+      {
+        "title": "Belvedere Gallery",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 25,
+        "notes": "Local favorite stop in Vienna, Austria."
+      },
+      {
+        "title": "Historic Café",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 28,
+        "notes": "Golden-hour experience to round out your day in Vienna."
+      }
+    ]
+  },
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "country": "Hungary",
+    "region": "Europe",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "tagline": "Thermal spa domes, illuminated Danube parliaments, and sweeping castle terraces.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 98,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "relaxed",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#D97706)",
+    "image": "/images/dest-budapest.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Parliament Night Cruise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 20,
+        "notes": "Signature highlight in Budapest. Arrive early for calm light."
+      },
+      {
+        "title": "Széchenyi Thermal Baths",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 16,
+        "notes": "Local favorite stop in Budapest, Hungary."
+      },
+      {
+        "title": "Fisherman's Bastion",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 18,
+        "notes": "Golden-hour experience to round out your day in Budapest."
+      }
+    ]
+  },
+  {
+    "id": "zurich",
+    "name": "Zurich",
+    "country": "Switzerland",
+    "region": "Europe",
+    "lat": 47.3769,
+    "lng": 8.5417,
+    "tagline": "Alpine lake swimming piers, medieval spires, chocolate boutiques, and crisp rail links.",
+    "bestSeason": "Jun – Sep, Dec",
+    "avgDailyUsd": 225,
+    "rating": 4.7,
+    "tags": [
+      "nature",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#1E293B)",
+    "image": "/images/dest-zurich.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Lake Zurich Promenade",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 45,
+        "notes": "Signature highlight in Zurich. Arrive early for calm light."
+      },
+      {
+        "title": "Old Town Altstadt",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 36,
+        "notes": "Local favorite stop in Zurich, Switzerland."
+      },
+      {
+        "title": "Uetliberg View",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 41,
+        "notes": "Golden-hour experience to round out your day in Zurich."
+      }
+    ]
+  },
+  {
+    "id": "munich",
+    "name": "Munich",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 48.1351,
+    "lng": 11.582,
+    "tagline": "Bavarian beer gardens, fairy-tale castle day trips, and lush riverside surf parks.",
+    "bestSeason": "May – Oct",
+    "avgDailyUsd": 152,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#1E3A8A,#0B6E99)",
+    "image": "/images/dest-munich.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Marienplatz Glockenspiel",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 30,
+        "notes": "Signature highlight in Munich. Arrive early for calm light."
+      },
+      {
+        "title": "English Garden",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 24,
+        "notes": "Local favorite stop in Munich, Germany."
+      },
+      {
+        "title": "Neuschwanstein Day Trip",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 27,
+        "notes": "Golden-hour experience to round out your day in Munich."
+      }
+    ]
+  },
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 52.52,
+    "lng": 13.405,
+    "tagline": "Layered twentieth-century history, creative galleries, lush lakes, and electric cafés.",
+    "bestSeason": "May – Sep",
+    "avgDailyUsd": 140,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#0F172A,#085476)",
+    "image": "/images/dest-berlin.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Brandenburg Gate",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 28,
+        "notes": "Signature highlight in Berlin. Arrive early for calm light."
+      },
+      {
+        "title": "Museum Island",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 22,
+        "notes": "Local favorite stop in Berlin, Germany."
+      },
+      {
+        "title": "East Side Gallery",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 25,
+        "notes": "Golden-hour experience to round out your day in Berlin."
+      }
+    ]
+  },
+  {
+    "id": "athens",
+    "name": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "tagline": "Golden marble temples towering above bougainvillea lanes and rooftop mezze terraces.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 118,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#B45309)",
+    "image": "/images/dest-athens.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Acropolis Morning",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 24,
+        "notes": "Signature highlight in Athens. Arrive early for calm light."
+      },
+      {
+        "title": "Plaka Walk",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 19,
+        "notes": "Local favorite stop in Athens, Greece."
+      },
+      {
+        "title": "Acropolis Museum",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 21,
+        "notes": "Golden-hour experience to round out your day in Athens."
+      }
+    ]
+  },
+  {
+    "id": "santorini",
+    "name": "Santorini",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 36.3932,
+    "lng": 25.4615,
+    "tagline": "Whitewashed caldera cliffs, cobalt domes, volcanic sails, and iconic Aegean sunsets.",
+    "bestSeason": "May – Jun, Sep – Oct",
+    "avgDailyUsd": 210,
+    "rating": 4.9,
+    "tags": [
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#1E3A8A)",
+    "image": "/images/dest-santorini.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Oia Sunset Trail",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 42,
+        "notes": "Signature highlight in Santorini. Arrive early for calm light."
+      },
+      {
+        "title": "Fira–Oia Cliff Hike",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 34,
+        "notes": "Local favorite stop in Santorini, Greece."
+      },
+      {
+        "title": "Caldera Catamaran",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 38,
+        "notes": "Golden-hour experience to round out your day in Santorini."
+      }
+    ]
+  },
+  {
+    "id": "dubrovnik",
+    "name": "Dubrovnik",
+    "country": "Croatia",
+    "region": "Europe",
+    "lat": 42.6507,
+    "lng": 18.0944,
+    "tagline": "Limestone sea walls ringing gleaming terracotta rooftops over sapphire Adriatic coves.",
+    "bestSeason": "May – Jun, Sep – Oct",
+    "avgDailyUsd": 145,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#D97706)",
+    "image": "/images/dest-dubrovnik.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "City Walls Walk",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 29,
+        "notes": "Signature highlight in Dubrovnik. Arrive early for calm light."
+      },
+      {
+        "title": "Srđ Hill Cable Car",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 23,
+        "notes": "Local favorite stop in Dubrovnik, Croatia."
+      },
+      {
+        "title": "Lokrum Island",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 26,
+        "notes": "Golden-hour experience to round out your day in Dubrovnik."
+      }
+    ]
+  },
+  {
+    "id": "edinburgh",
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 55.9533,
+    "lng": -3.1883,
+    "tagline": "Volcanic crag castles, misty closes, literary pubs, and sweeping Highland horizons.",
+    "bestSeason": "May – Sep",
+    "avgDailyUsd": 162,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#1E293B,#065F46)",
+    "image": "/images/dest-edinburgh.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Edinburgh Castle",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 32,
+        "notes": "Signature highlight in Edinburgh. Arrive early for calm light."
+      },
+      {
+        "title": "Arthur's Seat Hike",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 26,
+        "notes": "Local favorite stop in Edinburgh, United Kingdom."
+      },
+      {
+        "title": "Royal Mile",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 29,
+        "notes": "Golden-hour experience to round out your day in Edinburgh."
+      }
+    ]
+  },
+  {
+    "id": "abudhabi",
+    "name": "Abu Dhabi",
+    "country": "UAE",
+    "region": "Middle East",
+    "lat": 24.4539,
+    "lng": 54.3773,
+    "tagline": "Dazzling white mosque domes, floating Louvre canopies, and tranquil desert dunes.",
+    "bestSeason": "Nov – Mar",
+    "avgDailyUsd": 155,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#D97706)",
+    "image": "/images/dest-abudhabi.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Sheikh Zayed Mosque",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 31,
+        "notes": "Signature highlight in Abu Dhabi. Arrive early for calm light."
+      },
+      {
+        "title": "Louvre Abu Dhabi",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 25,
+        "notes": "Local favorite stop in Abu Dhabi, UAE."
+      },
+      {
+        "title": "Corniche Sunset",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 28,
+        "notes": "Golden-hour experience to round out your day in Abu Dhabi."
+      }
+    ]
+  },
+  {
+    "id": "doha",
+    "name": "Doha",
+    "country": "Qatar",
+    "region": "Middle East",
+    "lat": 25.2854,
+    "lng": 51.531,
+    "tagline": "Sculptural desert museums, glowing dhow harbours, and lantern-lit Souq Waqif alleys.",
+    "bestSeason": "Nov – Mar",
+    "avgDailyUsd": 150,
+    "rating": 4.7,
+    "tags": [
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#92400E)",
+    "image": "/images/dest-doha.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Museum of Islamic Art",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 30,
+        "notes": "Signature highlight in Doha. Arrive early for calm light."
+      },
+      {
+        "title": "Souq Waqif",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 24,
+        "notes": "Local favorite stop in Doha, Qatar."
+      },
+      {
+        "title": "Khor Al Adaid Sea",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 27,
+        "notes": "Golden-hour experience to round out your day in Doha."
+      }
+    ]
+  },
+  {
+    "id": "muscat",
+    "name": "Muscat",
+    "country": "Oman",
+    "region": "Middle East",
+    "lat": 23.588,
+    "lng": 58.3829,
+    "tagline": "Dramatic coastal fjords, turquoise wadis, rosewater souks, and serene Arabian charm.",
+    "bestSeason": "Oct – Apr",
+    "avgDailyUsd": 128,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "adventure",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#B45309)",
+    "image": "/images/dest-muscat.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Wadi Shab Swim",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 26,
+        "notes": "Signature highlight in Muscat. Arrive early for calm light."
+      },
+      {
+        "title": "Sultan Qaboos Mosque",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 20,
+        "notes": "Local favorite stop in Muscat, Oman."
+      },
+      {
+        "title": "Muttrah Corniche",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 23,
+        "notes": "Golden-hour experience to round out your day in Muscat."
+      }
+    ]
+  },
+  {
+    "id": "petra",
+    "name": "Petra",
+    "country": "Jordan",
+    "region": "Middle East",
+    "lat": 30.3285,
+    "lng": 35.4444,
+    "tagline": "Rose-red canyon cities carved straight into towering sandstone cliffs.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 122,
+    "rating": 4.9,
+    "tags": [
+      "cultural",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#7C2D12)",
+    "image": "/images/dest-petra.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "The Siq & Treasury",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 24,
+        "notes": "Signature highlight in Petra. Arrive early for calm light."
+      },
+      {
+        "title": "Monastery Hike",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 20,
+        "notes": "Local favorite stop in Petra, Jordan."
+      },
+      {
+        "title": "Wadi Rum Night",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 22,
+        "notes": "Golden-hour experience to round out your day in Petra."
+      }
+    ]
+  },
+  {
+    "id": "amman",
+    "name": "Amman",
+    "country": "Jordan",
+    "region": "Middle East",
+    "lat": 31.9454,
+    "lng": 35.9284,
+    "tagline": "Honey-stone hills, Roman amphitheatres, fragrant spice streets, and Dead Sea floats.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 95,
+    "rating": 4.6,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#1E3A5F)",
+    "image": "/images/dest-amman.jpg",
+    "suggestedDays": 2,
+    "highlights": [
+      {
+        "title": "Amman Citadel",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 19,
+        "notes": "Signature highlight in Amman. Arrive early for calm light."
+      },
+      {
+        "title": "Roman Theatre",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 15,
+        "notes": "Local favorite stop in Amman, Jordan."
+      },
+      {
+        "title": "Dead Sea Day Trip",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 17,
+        "notes": "Golden-hour experience to round out your day in Amman."
+      }
+    ]
+  },
+  {
+    "id": "jerusalem",
+    "name": "Jerusalem",
+    "country": "Israel",
+    "region": "Middle East",
+    "lat": 31.7683,
+    "lng": 35.2137,
+    "tagline": "Golden limestone walls uniting millennia of sacred architecture and vibrant markets.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 158,
+    "rating": 4.7,
+    "tags": [
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#0F1D2B)",
+    "image": "/images/dest-jerusalem.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Old City Quarters",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 32,
+        "notes": "Signature highlight in Jerusalem. Arrive early for calm light."
+      },
+      {
+        "title": "Mount of Olives View",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 25,
+        "notes": "Local favorite stop in Jerusalem, Israel."
+      },
+      {
+        "title": "Mahane Yehuda Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 28,
+        "notes": "Golden-hour experience to round out your day in Jerusalem."
+      }
+    ]
+  },
+  {
+    "id": "cappadocia",
+    "name": "Cappadocia",
+    "country": "Turkey",
+    "region": "Middle East",
+    "lat": 38.6431,
+    "lng": 34.8289,
+    "tagline": "Sunrise hot-air balloons drifting over honeycombed valleys and cave hotels.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 108,
+    "rating": 4.9,
+    "tags": [
+      "adventure",
+      "nature",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#D97706,#085476)",
+    "image": "/images/dest-cappadocia.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Sunrise Balloon Flight",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 22,
+        "notes": "Signature highlight in Cappadocia. Arrive early for calm light."
+      },
+      {
+        "title": "Göreme Open-Air Museum",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 17,
+        "notes": "Local favorite stop in Cappadocia, Turkey."
+      },
+      {
+        "title": "Rose Valley Trail",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 19,
+        "notes": "Golden-hour experience to round out your day in Cappadocia."
+      }
+    ]
+  },
+  {
+    "id": "marrakech",
+    "name": "Marrakech",
+    "country": "Morocco",
+    "region": "Africa",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "tagline": "Terracotta riads, lantern-lit medina souks, cedar gardens, and Atlas horizons.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 88,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#0B6E99)",
+    "image": "/images/dest-marrakech.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Jardin Majorelle",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 18,
+        "notes": "Signature highlight in Marrakech. Arrive early for calm light."
+      },
+      {
+        "title": "Bahia Palace",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 14,
+        "notes": "Local favorite stop in Marrakech, Morocco."
+      },
+      {
+        "title": "Jemaa el-Fnaa Dusk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 16,
+        "notes": "Golden-hour experience to round out your day in Marrakech."
+      }
+    ]
+  },
+  {
+    "id": "zanzibar",
+    "name": "Zanzibar",
+    "country": "Tanzania",
+    "region": "Africa",
+    "lat": -6.1659,
+    "lng": 39.2026,
+    "tagline": "Carved Stone Town doors, fragrant spice farms, and luminous turquoise sandbars.",
+    "bestSeason": "Jun – Oct, Dec – Feb",
+    "avgDailyUsd": 112,
+    "rating": 4.8,
+    "tags": [
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#0F766E)",
+    "image": "/images/dest-zanzibar.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Stone Town Walk",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 22,
+        "notes": "Signature highlight in Zanzibar. Arrive early for calm light."
+      },
+      {
+        "title": "Nungwi Beach",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 18,
+        "notes": "Local favorite stop in Zanzibar, Tanzania."
+      },
+      {
+        "title": "Prison Island Boat",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 20,
+        "notes": "Golden-hour experience to round out your day in Zanzibar."
+      }
+    ]
+  },
+  {
+    "id": "nairobi",
+    "name": "Nairobi & Maasai Mara",
+    "country": "Kenya",
+    "region": "Africa",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "tagline": "Golden savannah sunrise drives and wildlife sanctuaries framed by Rift Valley skies.",
+    "bestSeason": "Jul – Oct, Jan – Feb",
+    "avgDailyUsd": 165,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#065F46,#B45309)",
+    "image": "/images/dest-nairobi.jpg",
+    "suggestedDays": 5,
+    "highlights": [
+      {
+        "title": "Nairobi National Park",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 33,
+        "notes": "Signature highlight in Nairobi & Maasai Mara. Arrive early for calm light."
+      },
+      {
+        "title": "Maasai Mara Safari",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 26,
+        "notes": "Local favorite stop in Nairobi & Maasai Mara, Kenya."
+      },
+      {
+        "title": "Giraffe Centre",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 30,
+        "notes": "Golden-hour experience to round out your day in Nairobi & Maasai Mara."
+      }
+    ]
+  },
+  {
+    "id": "victoriafalls",
+    "name": "Victoria Falls",
+    "country": "Zimbabwe",
+    "region": "Africa",
+    "lat": -17.9243,
+    "lng": 25.8572,
+    "tagline": "Thundering rainbows over one of Earth's grandest waterfalls and Zambezi sunsets.",
+    "bestSeason": "Mar – Aug",
+    "avgDailyUsd": 140,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#065F46)",
+    "image": "/images/dest-victoriafalls.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Falls Rainforest Walk",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 28,
+        "notes": "Signature highlight in Victoria Falls. Arrive early for calm light."
+      },
+      {
+        "title": "Zambezi Sunset Cruise",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 22,
+        "notes": "Local favorite stop in Victoria Falls, Zimbabwe."
+      },
+      {
+        "title": "Devil's Pool View",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 25,
+        "notes": "Golden-hour experience to round out your day in Victoria Falls."
+      }
+    ]
+  },
+  {
+    "id": "mauritius",
+    "name": "Mauritius",
+    "country": "Mauritius",
+    "region": "Africa",
+    "lat": -20.3484,
+    "lng": 57.5522,
+    "tagline": "Emerald volcanic peaks plunging into calm coral-ringed Indian Ocean lagoons.",
+    "bestSeason": "May – Dec",
+    "avgDailyUsd": 138,
+    "rating": 4.8,
+    "tags": [
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#0D9488)",
+    "image": "/images/dest-mauritius.jpg",
+    "suggestedDays": 5,
+    "highlights": [
+      {
+        "title": "Le Morne Brabant",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 28,
+        "notes": "Signature highlight in Mauritius. Arrive early for calm light."
+      },
+      {
+        "title": "Chamarel Seven Colors",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 22,
+        "notes": "Local favorite stop in Mauritius, Mauritius."
+      },
+      {
+        "title": "Île aux Cerfs",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 25,
+        "notes": "Golden-hour experience to round out your day in Mauritius."
+      }
+    ]
+  },
+  {
+    "id": "luxor",
+    "name": "Luxor",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 25.6872,
+    "lng": 32.6396,
+    "tagline": "Colossal Nile colonnades, painted royal tombs, and tranquil desert balloon dawns.",
+    "bestSeason": "Oct – Apr",
+    "avgDailyUsd": 72,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#92400E,#085476)",
+    "image": "/images/dest-luxor.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Karnak Temple",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 14,
+        "notes": "Signature highlight in Luxor. Arrive early for calm light."
+      },
+      {
+        "title": "Valley of the Kings",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 12,
+        "notes": "Local favorite stop in Luxor, Egypt."
+      },
+      {
+        "title": "Luxor Temple Dusk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 13,
+        "notes": "Golden-hour experience to round out your day in Luxor."
+      }
+    ]
+  },
+  {
+    "id": "sanfrancisco",
+    "name": "San Francisco",
+    "country": "USA",
+    "region": "Americas",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "tagline": "Crimson bridge mists, sunlit bay hills, vintage cable cars, and coastal redwoods.",
+    "bestSeason": "Sep – Nov",
+    "avgDailyUsd": 215,
+    "rating": 4.7,
+    "tags": [
+      "mixed",
+      "nature",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#B45309,#0B6E99)",
+    "image": "/images/dest-sanfrancisco.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Golden Gate Overlook",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 43,
+        "notes": "Signature highlight in San Francisco. Arrive early for calm light."
+      },
+      {
+        "title": "Alcatraz Ferry",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 34,
+        "notes": "Local favorite stop in San Francisco, USA."
+      },
+      {
+        "title": "Ferry Building Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 39,
+        "notes": "Golden-hour experience to round out your day in San Francisco."
+      }
+    ]
+  },
+  {
+    "id": "losangeles",
+    "name": "Los Angeles",
+    "country": "USA",
+    "region": "Americas",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "tagline": "Pacific sunset piers, canyon observatories, iconic studio hills, and global tacos.",
+    "bestSeason": "Apr – Jun, Sep – Oct",
+    "avgDailyUsd": 205,
+    "rating": 4.6,
+    "tags": [
+      "mixed",
+      "food",
+      "relaxed"
+    ],
+    "gradient": "linear-gradient(135deg,#D97706,#0284C7)",
+    "image": "/images/dest-losangeles.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Griffith Observatory",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 41,
+        "notes": "Signature highlight in Los Angeles. Arrive early for calm light."
+      },
+      {
+        "title": "Santa Monica Pier",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 33,
+        "notes": "Local favorite stop in Los Angeles, USA."
+      },
+      {
+        "title": "Getty Center",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 37,
+        "notes": "Golden-hour experience to round out your day in Los Angeles."
+      }
+    ]
+  },
+  {
+    "id": "miami",
+    "name": "Miami",
+    "country": "USA",
+    "region": "Americas",
+    "lat": 25.7617,
+    "lng": -80.1918,
+    "tagline": "Pastel Art Deco boulevards, turquoise Biscayne waters, and vibrant Latin flavors.",
+    "bestSeason": "Nov – Apr",
+    "avgDailyUsd": 195,
+    "rating": 4.6,
+    "tags": [
+      "relaxed",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#D97706)",
+    "image": "/images/dest-miami.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "South Beach Art Deco",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 39,
+        "notes": "Signature highlight in Miami. Arrive early for calm light."
+      },
+      {
+        "title": "Wynwood Walls",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 31,
+        "notes": "Local favorite stop in Miami, USA."
+      },
+      {
+        "title": "Everglades Airboat",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 35,
+        "notes": "Golden-hour experience to round out your day in Miami."
+      }
+    ]
+  },
+  {
+    "id": "lasvegas",
+    "name": "Las Vegas",
+    "country": "USA",
+    "region": "Americas",
+    "lat": 36.1699,
+    "lng": -115.1398,
+    "tagline": "Electric desert nights paired with sweeping Red Rock and Grand Canyon vistas.",
+    "bestSeason": "Mar – May, Oct – Nov",
+    "avgDailyUsd": 185,
+    "rating": 4.6,
+    "tags": [
+      "mixed",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#1E293B,#D97706)",
+    "image": "/images/dest-lasvegas.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "The Strip Walk",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 37,
+        "notes": "Signature highlight in Las Vegas. Arrive early for calm light."
+      },
+      {
+        "title": "Red Rock Canyon",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 30,
+        "notes": "Local favorite stop in Las Vegas, USA."
+      },
+      {
+        "title": "Grand Canyon West",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 33,
+        "notes": "Golden-hour experience to round out your day in Las Vegas."
+      }
+    ]
+  },
+  {
+    "id": "vancouver",
+    "name": "Vancouver",
+    "country": "Canada",
+    "region": "Americas",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "tagline": "Glass skylines tucked right between Pacific inlets, cedar rainforests, and ski peaks.",
+    "bestSeason": "Jun – Sep",
+    "avgDailyUsd": 185,
+    "rating": 4.8,
+    "tags": [
+      "nature",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#065F46,#0B6E99)",
+    "image": "/images/dest-vancouver.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "Stanley Park Seawall",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 37,
+        "notes": "Signature highlight in Vancouver. Arrive early for calm light."
+      },
+      {
+        "title": "Capilano Bridge",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 30,
+        "notes": "Local favorite stop in Vancouver, Canada."
+      },
+      {
+        "title": "Granville Island",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 33,
+        "notes": "Golden-hour experience to round out your day in Vancouver."
+      }
+    ]
+  },
+  {
+    "id": "banff",
+    "name": "Banff & Lake Louise",
+    "country": "Canada",
+    "region": "Americas",
+    "lat": 51.1784,
+    "lng": -115.5708,
+    "tagline": "Electric-blue glacial lakes framed by jagged snow-dusted Rocky Mountain spires.",
+    "bestSeason": "Jun – Sep, Dec – Mar",
+    "avgDailyUsd": 195,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#1E3A5F)",
+    "image": "/images/dest-banff.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Lake Louise Sunrise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 39,
+        "notes": "Signature highlight in Banff & Lake Louise. Arrive early for calm light."
+      },
+      {
+        "title": "Moraine Lake",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 31,
+        "notes": "Local favorite stop in Banff & Lake Louise, Canada."
+      },
+      {
+        "title": "Icefields Parkway",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 35,
+        "notes": "Golden-hour experience to round out your day in Banff & Lake Louise."
+      }
+    ]
+  },
+  {
+    "id": "toronto",
+    "name": "Toronto",
+    "country": "Canada",
+    "region": "Americas",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "tagline": "Multicultural neighborhoods, Lake Ontario islands, and iconic Niagara Falls trips.",
+    "bestSeason": "May – Oct",
+    "avgDailyUsd": 165,
+    "rating": 4.7,
+    "tags": [
+      "mixed",
+      "food",
+      "cultural"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#1E293B)",
+    "image": "/images/dest-toronto.jpg",
+    "suggestedDays": 3,
+    "highlights": [
+      {
+        "title": "CN Tower Edge",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 33,
+        "notes": "Signature highlight in Toronto. Arrive early for calm light."
+      },
+      {
+        "title": "Distillery District",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 26,
+        "notes": "Local favorite stop in Toronto, Canada."
+      },
+      {
+        "title": "Niagara Falls Day Trip",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 30,
+        "notes": "Golden-hour experience to round out your day in Toronto."
+      }
+    ]
+  },
+  {
+    "id": "cancun",
+    "name": "Cancún & Tulum",
+    "country": "Mexico",
+    "region": "Americas",
+    "lat": 21.1619,
+    "lng": -86.8515,
+    "tagline": "Caribbean turquoise shallows, hidden jungle cenotes, and cliffside Mayan temples.",
+    "bestSeason": "Dec – Apr",
+    "avgDailyUsd": 145,
+    "rating": 4.8,
+    "tags": [
+      "relaxed",
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0D9488,#0284C7)",
+    "image": "/images/dest-cancun.jpg",
+    "suggestedDays": 5,
+    "highlights": [
+      {
+        "title": "Tulum Ruins Coast",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 29,
+        "notes": "Signature highlight in Cancún & Tulum. Arrive early for calm light."
+      },
+      {
+        "title": "Cenote Swim",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 23,
+        "notes": "Local favorite stop in Cancún & Tulum, Mexico."
+      },
+      {
+        "title": "Chichén Itzá",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 26,
+        "notes": "Golden-hour experience to round out your day in Cancún & Tulum."
+      }
+    ]
+  },
+  {
+    "id": "machupicchu",
+    "name": "Cusco & Machu Picchu",
+    "country": "Peru",
+    "region": "Americas",
+    "lat": -13.1631,
+    "lng": -72.545,
+    "tagline": "Misty Andean peaks cradling terraced Inca stone citadels above cloud forests.",
+    "bestSeason": "May – Sep",
+    "avgDailyUsd": 108,
+    "rating": 4.9,
+    "tags": [
+      "adventure",
+      "cultural",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#065F46,#92400E)",
+    "image": "/images/dest-machupicchu.jpg",
+    "suggestedDays": 5,
+    "highlights": [
+      {
+        "title": "Machu Picchu Dawn",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 22,
+        "notes": "Signature highlight in Cusco & Machu Picchu. Arrive early for calm light."
+      },
+      {
+        "title": "Sacred Valley",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 17,
+        "notes": "Local favorite stop in Cusco & Machu Picchu, Peru."
+      },
+      {
+        "title": "Cusco Plaza",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 19,
+        "notes": "Golden-hour experience to round out your day in Cusco & Machu Picchu."
+      }
+    ]
+  },
+  {
+    "id": "buenosaires",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "region": "Americas",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "tagline": "Grand sunlit cafés, tango courtyards, jacaranda avenues, and vibrant neighborhood bars.",
+    "bestSeason": "Oct – Nov, Mar – May",
+    "avgDailyUsd": 92,
+    "rating": 4.8,
+    "tags": [
+      "cultural",
+      "food"
+    ],
+    "gradient": "linear-gradient(135deg,#085476,#B45309)",
+    "image": "/images/dest-buenosaires.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "La Boca Caminito",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 18,
+        "notes": "Signature highlight in Buenos Aires. Arrive early for calm light."
+      },
+      {
+        "title": "Recoleta Walk",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 15,
+        "notes": "Local favorite stop in Buenos Aires, Argentina."
+      },
+      {
+        "title": "San Telmo Market",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 17,
+        "notes": "Golden-hour experience to round out your day in Buenos Aires."
+      }
+    ]
+  },
+  {
+    "id": "patagonia",
+    "name": "Patagonia",
+    "country": "Chile",
+    "region": "Americas",
+    "lat": -50.9423,
+    "lng": -73.4068,
+    "tagline": "Granite towers, calving sapphire glaciers, and wild windswept southern horizons.",
+    "bestSeason": "Nov – Mar",
+    "avgDailyUsd": 175,
+    "rating": 4.9,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "gradient": "linear-gradient(135deg,#0F1D2B,#0284C7)",
+    "image": "/images/dest-patagonia.jpg",
+    "suggestedDays": 6,
+    "highlights": [
+      {
+        "title": "Torres del Paine Base",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 35,
+        "notes": "Signature highlight in Patagonia. Arrive early for calm light."
+      },
+      {
+        "title": "Grey Glacier",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 28,
+        "notes": "Local favorite stop in Patagonia, Chile."
+      },
+      {
+        "title": "Mirador Cuernos",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 32,
+        "notes": "Golden-hour experience to round out your day in Patagonia."
+      }
+    ]
+  },
+  {
+    "id": "melbourne",
+    "name": "Melbourne",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "tagline": "Mural-splashed espresso laneways, seaside drives, botanical gardens, and lively arts.",
+    "bestSeason": "Oct – Nov, Mar – May",
+    "avgDailyUsd": 165,
+    "rating": 4.8,
+    "tags": [
+      "food",
+      "cultural",
+      "mixed"
+    ],
+    "gradient": "linear-gradient(135deg,#0B6E99,#1E293B)",
+    "image": "/images/dest-melbourne.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Great Ocean Road",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 33,
+        "notes": "Signature highlight in Melbourne. Arrive early for calm light."
+      },
+      {
+        "title": "Hosier Lane & Coffee",
+        "category": "food",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 26,
+        "notes": "Local favorite stop in Melbourne, Australia."
+      },
+      {
+        "title": "Yarra River Walk",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 30,
+        "notes": "Golden-hour experience to round out your day in Melbourne."
+      }
+    ]
+  },
+  {
+    "id": "goldcoast",
+    "name": "Gold Coast",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -28.0167,
+    "lng": 153.4,
+    "tagline": "Sun-bleached surf ribbons backed by glowing hinterland rainforests and skyline bays.",
+    "bestSeason": "Apr – May, Sep – Nov",
+    "avgDailyUsd": 155,
+    "rating": 4.7,
+    "tags": [
+      "relaxed",
+      "adventure",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#D97706)",
+    "image": "/images/dest-goldcoast.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Surfers Paradise",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 31,
+        "notes": "Signature highlight in Gold Coast. Arrive early for calm light."
+      },
+      {
+        "title": "Burleigh Heads Walk",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 25,
+        "notes": "Local favorite stop in Gold Coast, Australia."
+      },
+      {
+        "title": "Springbrook Falls",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 28,
+        "notes": "Golden-hour experience to round out your day in Gold Coast."
+      }
+    ]
+  },
+  {
+    "id": "fiji",
+    "name": "Fiji Islands",
+    "country": "Fiji",
+    "region": "Oceania",
+    "lat": -17.7134,
+    "lng": 178.065,
+    "tagline": "Warm South Pacific smiles, kaleidoscopic reefs, and palm-fringed lagoon hammocks.",
+    "bestSeason": "May – Oct",
+    "avgDailyUsd": 168,
+    "rating": 4.8,
+    "tags": [
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#0D9488)",
+    "image": "/images/dest-fiji.jpg",
+    "suggestedDays": 5,
+    "highlights": [
+      {
+        "title": "Mamanuca Islands",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 34,
+        "notes": "Signature highlight in Fiji Islands. Arrive early for calm light."
+      },
+      {
+        "title": "Coral Reef Dive",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 27,
+        "notes": "Local favorite stop in Fiji Islands, Fiji."
+      },
+      {
+        "title": "Sunset Sailing",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 30,
+        "notes": "Golden-hour experience to round out your day in Fiji Islands."
+      }
+    ]
+  },
+  {
+    "id": "borabora",
+    "name": "Bora Bora",
+    "country": "French Polynesia",
+    "region": "Oceania",
+    "lat": -16.5004,
+    "lng": -151.7415,
+    "tagline": "Emerald volcanic spire ringed by luminous aquamarine reef and serene bungalows.",
+    "bestSeason": "May – Oct",
+    "avgDailyUsd": 310,
+    "rating": 4.9,
+    "tags": [
+      "relaxed",
+      "nature"
+    ],
+    "gradient": "linear-gradient(135deg,#0284C7,#085476)",
+    "image": "/images/dest-borabora.jpg",
+    "suggestedDays": 4,
+    "highlights": [
+      {
+        "title": "Mount Otemanu View",
+        "category": "sightseeing",
+        "startTime": "08:30",
+        "endTime": "11:00",
+        "costUsd": 62,
+        "notes": "Signature highlight in Bora Bora. Arrive early for calm light."
+      },
+      {
+        "title": "Lagoon Snorkel",
+        "category": "sightseeing",
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "costUsd": 50,
+        "notes": "Local favorite stop in Bora Bora, French Polynesia."
+      },
+      {
+        "title": "Matira Beach",
+        "category": "other",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "costUsd": 56,
+        "notes": "Golden-hour experience to round out your day in Bora Bora."
+      }
+    ]
+  }
+]

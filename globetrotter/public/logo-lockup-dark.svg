@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 108" role="img" aria-label="TripInside Web Logo Dark">
+  <defs>
+    <linearGradient id="td-bg" x1="8" y1="8" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E88BD"/>
+      <stop offset="52%" stop-color="#09567B"/>
+      <stop offset="100%" stop-color="#06192B"/>
+    </linearGradient>
+    <linearGradient id="td-beacon" x1="60" y1="16" x2="78" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#C86D18"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8,12)">
+    <rect x="0" y="0" width="84" height="84" rx="20" fill="url(#td-bg)" stroke="#7DD3FC" stroke-opacity="0.28" stroke-width="1.5"/>
+    <path d="M42 15.5c-12.7 0-23 10.05-23 22.46 0 14.34 16.02 27.68 21.2 31.6a3 3 0 0 0 3.6 0c5.18-3.92 21.2-17.26 21.2-31.6 0-12.41-10.3-22.46-23-22.46Z" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linejoin="round"/>
+    <path d="M29 47 C 32 33, 42 26, 53 23.5" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round"/>
+    <circle cx="29" cy="47" r="3.4" fill="#7DD3FC"/>
+    <path d="M34 52.5 C 39.5 43, 47 38, 55 36" fill="none" stroke="#7DD3FC" stroke-opacity="0.58" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="58" cy="22" r="7.5" fill="url(#td-beacon)" stroke="#072136" stroke-width="2.4"/>
+    <circle cx="58" cy="22" r="2.6" fill="#FFFDF9"/>
+  </g>
+  <text x="110" y="57" fill="#F5F2EC" font-family="Fraunces, Georgia, serif" font-size="44" font-weight="800" letter-spacing="-1.2">Trip<tspan fill="#38BDF8">Inside</tspan></text>
+  <text x="112" y="84" fill="#9EB0C4" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="2.3">PLAN · COMPARE · TRAVEL SAFE</text>
+</svg>

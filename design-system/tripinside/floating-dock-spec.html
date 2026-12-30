@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>UI-DOCK-001 — Floating Navigation Dock Dimensional Reference</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 28px;
+    background: #ffffff;
+    color: #111111;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1700px; margin: 0 auto; }
+  .tb {
+    border: 1.2px solid #111111;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 18px;
+  }
+  .tb-top {
+    display: grid;
+    grid-template-columns: 2.6fr repeat(6, 1fr);
+    border-bottom: 0.8px solid #111111;
+  }
+  .cell {
+    padding: 12px 14px;
+    border-right: 0.8px solid #111111;
+  }
+  .cell:last-child { border-right: 0; }
+  .lbl {
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #555555;
+    margin-bottom: 4px;
+  }
+  .val {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #111111;
+  }
+  .title-main {
+    font-size: 24px;
+    font-weight: 300;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.1;
+  }
+  .title-sub {
+    margin-top: 5px;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #444444;
+  }
+  .tb-notes {
+    padding: 12px 14px;
+    border-bottom: 0.8px solid #111111;
+    font-size: 10px;
+    line-height: 1.55;
+    color: #222222;
+  }
+  .notes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 32px;
+    margin-top: 4px;
+  }
+  .tb-vars {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+  }
+  .tb-vars .cell { padding: 10px 12px; }
+  .tb-vars .v {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #111111;
+  }
+  .tb-vars .f {
+    font-size: 10px;
+    color: #555555;
+    margin-top: 2px;
+  }
+  .sheet-scroll { overflow-x: auto; }
+  svg#sheet {
+    display: block;
+    width: 100%;
+    min-width: 1100px;
+    height: auto;
+    background: #ffffff;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #444444;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tb">
+    <div class="tb-top">
+      <div class="cell">
+        <div class="lbl">Component Drawing</div>
+        <div class="title-main">Floating Navigation Dock</div>
+        <div class="title-sub">5-Slot Translucent Pill Bar · Peer Navigation Architecture · Touch &amp; Safe-Area Geometry</div>
+      </div>
+      <div class="cell"><div class="lbl">Dwg No.</div><div class="val">UI-DOCK-001</div></div>
+      <div class="cell"><div class="lbl">Rev</div><div class="val">B</div></div>
+      <div class="cell"><div class="lbl">Sheets</div><div class="val">1 of 1</div></div>
+      <div class="cell"><div class="lbl">Units</div><div class="val">DP / PX</div></div>
+      <div class="cell"><div class="lbl">Scale</div><div class="val">NTS (Ref)</div></div>
+      <div class="cell"><div class="lbl">Source</div><div class="val">FloatingDock.tsx</div></div>
+    </div>
+    <div class="tb-notes">
+      <div class="lbl">Notes: (Unless otherwise specified)</div>
+      <div class="notes-grid">
+        <div>1. Do not scale drawing. All dimensions are variable codes defined in tables.</div>
+        <div>4. Slots are placeholders; no content-dependent text widths are dimensioned.</div>
+        <div>2. Values in DP (Android) / logical PX. Derived formulas are shown lowercase.</div>
+        <div>5. HUG = sized by content · FLEX = equal remaining share · FILL = parent width.</div>
+        <div>3. Grayscale monochrome by design; line weight &amp; dash distinguish hierarchy.</div>
+        <div>6. [TBD] marks parameters pending device-class or landscape calibration.</div>
+      </div>
+    </div>
+    <div class="tb-vars">
+      <div class="cell"><div class="lbl">W · dock-w</div><div class="v">min(VW−2·S1, 460)</div><div class="f">max width 460 dp</div></div>
+      <div class="cell"><div class="lbl">H2 · pill-h</div><div class="v">2·S2 + H1</div><div class="f">2·7 + 48 = 62 (ref)</div></div>
+      <div class="cell"><div class="lbl">R1 · pill-r</div><div class="v">H2 ÷ 2</div><div class="f">999 token → 31 drawn</div></div>
+      <div class="cell"><div class="lbl">R2 · item-r</div><div class="v">R1 − B1 − S2</div><div class="f">31 − 1 − 7 = 23 (ref)</div></div>
+      <div class="cell"><div class="lbl">T1 · touch-min</div><div class="v">48 + 2·HS</div><div class="f">48 + 8 = 56 eff.</div></div>
+      <div class="cell"><div class="lbl">SB · bottom-gap</div><div class="v">max(BI, 12)</div><div class="f">gesture bar clearance</div></div>
+      <div class="cell"><div class="lbl">E3 · shadow-bot</div><div class="v">SR + YO</div><div class="f">18 + 10 = 28 dp</div></div>
+    </div>
+  </div>
+
+  <div class="sheet-scroll">
+    <svg id="sheet" viewBox="0 0 1700 1060" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div>
+
+  <div class="footer">
+    <span>2026-12-29 | UI Component Reference</span>
+    <span>Floating Navigation Dock, Architecture | Sheet 1 of 1</span>
+  </div>
+</div>
+
+<script>
+(function () {
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  const svg = document.getElementById("sheet");
+  const el = (tag, attrs = {}, parent = svg) => {
+    const n = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    parent.appendChild(n);
+    return n;
+  };
+  const txt = (x, y, s, attrs = {}, parent = svg) => {
+    const t = el("text", Object.assign({
+      x, y,
+      "font-family": "Helvetica Neue, Helvetica, Arial, sans-serif",
+      "font-size": 11,
+      fill: "#111111",
+    }, attrs), parent);
+    t.textContent = s;
+    return t;
+  };
+
+  // Defs: arrows + hatch
+  const defs = el("defs");
+  const mStart = el("marker", { id: "arrS", viewBox: "0 0 8 8", refX: 1, refY: 4, markerWidth: 7, markerHeight: 7, orient: "auto" }, defs);
+  el("path", { d: "M 7 1 L 1 4 L 7 7 z", fill: "#111111" }, mStart);
+  const mEnd = el("marker", { id: "arrE", viewBox: "0 0 8 8", refX: 7, refY: 4, markerWidth: 7, markerHeight: 7, orient: "auto" }, defs);
+  el("path", { d: "M 1 1 L 7 4 L 1 7 z", fill: "#111111" }, mEnd);
+  const hatch = el("pattern", { id: "hatch", width: 8, height: 8, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" }, defs);
+  el("line", { x1: 0, y1: 0, x2: 0, y2: 8, stroke: "#b8b8b8", "stroke-width": 1 }, hatch);
+
+  // Sheet border
+  el("rect", { x: 12, y: 12, width: 1676, height: 1036, rx: 16, fill: "#ffffff", stroke: "#111111", "stroke-width": 1.2 });
+
+  function dimH(x1, x2, y, ext1Y, ext2Y, label, opts = {}) {
+    el("line", { x1, y1: ext1Y, x2: x1, y2: y + (ext1Y < y ? 5 : -5), stroke: "#111111", "stroke-width": 0.55 });
+    el("line", { x1: x2, y1: ext2Y, x2: x2, y2: y + (ext2Y < y ? 5 : -5), stroke: "#111111", "stroke-width": 0.55 });
+    el("line", { x1, y1: y, x2, y2: y, stroke: "#111111", "stroke-width": 0.7, "marker-start": "url(#arrS)", "marker-end": "url(#arrE)" });
+    const mx = (x1 + x2) / 2 + (opts.dx || 0);
+    const my = y + (opts.below ? 14 : -4) + (opts.dy || 0);
+    txt(mx, my, label, { "text-anchor": "middle", "font-size": 10.5, "font-weight": 600, stroke: "#ffffff", "stroke-width": 4, "paint-order": "stroke" });
+  }
+
+  function dimV(y1, y2, x, ext1X, ext2X, label, side = "l") {
+    el("line", { x1: ext1X, y1, x2: x + (ext1X < x ? 5 : -5), y2: y1, stroke: "#111111", "stroke-width": 0.55 });
+    el("line", { x1: ext2X, y1: y2, x2: x + (ext2X < x ? 5 : -5), y2: y2, stroke: "#111111", "stroke-width": 0.55 });
+    el("line", { x1: x, y1, x2: x, y2, stroke: "#111111", "stroke-width": 0.7, "marker-start": "url(#arrS)", "marker-end": "url(#arrE)" });
+    const lx = side === "l" ? x - 8 : x + 8;
+    const anchor = side === "l" ? "end" : "start";
+    txt(lx, (y1 + y2) / 2 + 4, label, { "text-anchor": anchor, "font-size": 10.5, "font-weight": 600, stroke: "#ffffff", "stroke-width": 4, "paint-order": "stroke" });
+  }
+
+  function callout(px, py, ex, ey, label, align = "start") {
+    el("circle", { cx: px, cy: py, r: 2.3, fill: "#111111" });
+    el("line", { x1: px, y1: py, x2: ex, y2: ey, stroke: "#111111", "stroke-width": 0.65 });
+    const sx = align === "start" ? ex + 26 : ex - 26;
+    el("line", { x1: ex, y1: ey, x2: sx, y2: ey, stroke: "#111111", "stroke-width": 0.65 });
+    txt(sx + (align === "start" ? 5 : -5), ey + 3.5, label, { "text-anchor": align, "font-size": 9.8, "font-weight": 600 });
+  }
+
+  function nb(x, y, n) {
+    el("rect", { x: x - 8, y: y - 8, width: 16, height: 16, rx: 2, fill: "#ffffff", stroke: "#111111", "stroke-width": 0.9 });
+    txt(x, y + 3.5, String(n), { "text-anchor": "middle", "font-size": 9.5, "font-weight": 700 });
+  }
+
+  function viewTitle(x, y, title, sub) {
+    txt(x, y, title, { "font-size": 12, "font-weight": 700, "letter-spacing": "0.1em" });
+    if (sub) txt(x, y + 14, sub, { "font-size": 9.2, fill: "#555555", "letter-spacing": "0.06em" });
+  }
+
+  function table(x, y, title, rows) {
+    const cw = [46, 118, 128];
+    const tw = cw[0] + cw[1] + cw[2];
+    const rh = 20;
+    txt(x, y - 7, title, { "font-size": 10.5, "font-weight": 700, "letter-spacing": "0.1em" });
+    el("rect", { x, y, width: tw, height: rh, fill: "#efefef", stroke: "#111111", "stroke-width": 0.8 });
+    txt(x + 6, y + 13.5, "CODE", { "font-size": 8.8, "font-weight": 700, "letter-spacing": "0.06em" });
+    txt(x + cw[0] + 6, y + 13.5, "VARIABLE", { "font-size": 8.8, "font-weight": 700, "letter-spacing": "0.06em" });
+    txt(x + cw[0] + cw[1] + 6, y + 13.5, "VALUE", { "font-size": 8.8, "font-weight": 700, "letter-spacing": "0.06em" });
+    rows.forEach((r, i) => {
+      const ry = y + rh * (i + 1);
+      el("rect", { x, y: ry, width: tw, height: rh, fill: i % 2 ? "#fafafa" : "#ffffff", stroke: "#111111", "stroke-width": 0.55 });
+      txt(x + 6, ry + 13.5, r[0], { "font-size": 9.5, "font-weight": 700 });
+      txt(x + cw[0] + 6, ry + 13.5, r[1], { "font-size": 9.5, fill: "#333333" });
+      txt(x + cw[0] + cw[1] + 6, ry + 13.5, r[2], { "font-size": 9.2, fill: "#111111" });
+    });
+    el("line", { x1: x + cw[0], y1: y, x2: x + cw[0], y2: y + rh * (rows.length + 1), stroke: "#111111", "stroke-width": 0.55 });
+    el("line", { x1: x + cw[0] + cw[1], y1: y, x2: x + cw[0] + cw[1], y2: y + rh * (rows.length + 1), stroke: "#111111", "stroke-width": 0.55 });
+    return y + rh * (rows.length + 1) + 28;
+  }
+
+  // 1. Notes (Top-Left)
+  viewTitle(46, 54, "NOTES", "REFERENCED BY BOXED CALLOUTS ON PLAN");
+  const noteLines = [
+    [1, "Active slot adds border B1, fill tint, and indicator pip P1."],
+    [2, "Top specular rim hairline sits 26 dp inset on each side."],
+    [3, "5 peer slots share width equally (FLEX = (W−2·S2)/5)."],
+    [4, "Touch target expands via HS=4 + PR=10 retention offset."],
+    [5, "Bottom offset clears system gesture bar: max(BI, 12)."],
+    [0, "Peer tab switches commit instantaneously (zero slide)."],
+    [0, "Selection haptic fires on non-active tab press only."],
+  ];
+  noteLines.forEach(([n, str], i) => {
+    const ny = 82 + i * 24;
+    if (n > 0) nb(56, ny - 3, n);
+    txt(n > 0 ? 74 : 48, ny, str, { "font-size": 9.8, fill: "#222222" });
+  });
+
+  // 2. Shadow Envelope (Left Mid)
+  viewTitle(46, 286, "SHADOW ENVELOPE", "ELEVATION 18 · RADIUS 18 · OFFSET Y=10");
+  el("rect", { x: 76, y: 318, width: 280, height: 112, rx: 40, fill: "none", stroke: "#555555", "stroke-width": 0.8, "stroke-dasharray": "8 4 2 4" });
+  el("rect", { x: 96, y: 330, width: 240, height: 68, rx: 34, fill: "url(#hatch)", stroke: "#111111", "stroke-width": 1.3 });
+  dimV(318, 330, 62, 76, 96, "E1=8", "l");
+  dimV(398, 430, 62, 96, 76, "E3=28", "l");
+  dimH(76, 96, 444, 430, 398, "E2", { below: true });
+  txt(216, 368, "FOOTPRINT (W × H2)", { "text-anchor": "middle", "font-size": 9, "font-weight": 700, "letter-spacing": "0.08em", stroke: "#ffffff", "stroke-width": 4, "paint-order": "stroke" });
+
+  // 3. Exploded Axonometric Stack (Bottom-Left)
+  viewTitle(46, 514, "EXPLODED LAYER STACK", "COMPOSITING ORDER · BACK TO FRONT");
+  const layers = [
+    { z: 0,   fill: "#ffffff", dash: "4 3", lbl: "L0 · SCROLL CONTENT PASS-THROUGH" },
+    { z: 54,  fill: "#e5e5e5", dash: "",    lbl: "L1 · SHADOW FOOTPRINT (E1–E3)" },
+    { z: 108, fill: "#f2f2f2", dash: "",    lbl: "L2 · BLUR SURFACE (STATIC, I=65)" },
+    { z: 162, fill: "#fafafa", dash: "",    lbl: "L3 · SPECULAR RIM HAIRLINE (RM=26)" },
+    { z: 216, fill: "#ffffff", dash: "",    lbl: "L4 · 5× FLEX SLOTS + ACTIVE PIP" },
+  ];
+  layers.forEach((L, idx) => {
+    const g = el("g", { transform: `matrix(0.86, 0.13, -0.28, 0.42, 248, ${850 - L.z})` });
+    el("rect", {
+      x: 0, y: 0, width: 196, height: 64, rx: 32,
+      fill: L.fill, stroke: "#111111", "stroke-width": idx === 2 ? 1.5 : 1,
+      "stroke-dasharray": L.dash, "vector-effect": "non-scaling-stroke",
+    }, g);
+    if (idx === 3) {
+      el("line", { x1: 26, y1: 1, x2: 170, y2: 1, stroke: "#111111", "stroke-width": 1.8, "vector-effect": "non-scaling-stroke" }, g);
+    }
+    if (idx === 4) {
+      for (let s = 0; s < 5; s++) {
+        el("rect", {
+          x: 9 + s * 36, y: 9, width: 32, height: 46, rx: 16,
+          fill: s === 0 ? "#dcdcdc" : "none", stroke: "#111111", "stroke-width": 0.9,
+          "stroke-dasharray": s === 0 ? "" : "3 2", "vector-effect": "non-scaling-stroke",
+        }, g);
+      }
+    }
+    const ly = 865 - L.z;
+    el("line", { x1: 232, y1: ly, x2: 198, y2: ly, stroke: "#555555", "stroke-width": 0.55 });
+    txt(46, ly + 3, L.lbl, { "font-size": 7.9, "font-weight": 600, "letter-spacing": "0.04em" });
+  });
+
+  // 4. Plan View (Top-Center, Scale ~1.65:1 so H1 & tables have generous air)
+  viewTitle(460, 54, "PLAN VIEW — FRONT", "SCALE ≈ 1.65:1 · 5 EQUAL FLEX SLOTS · ZERO HARDCODED TEXT WIDTH");
+  const px = 460, py = 180, pw = 760, ph = 112; // proportional to 460x62
+  const pad = 12; // S2=7 * 1.65
+  // Centerlines
+  el("line", { x1: px - 28, y1: py + ph / 2, x2: px + pw + 28, y2: py + ph / 2, stroke: "#999999", "stroke-width": 0.5, "stroke-dasharray": "10 4 2 4" });
+  el("line", { x1: px + pw / 2, y1: py - 24, x2: px + pw / 2, y2: py + ph + 24, stroke: "#999999", "stroke-width": 0.5, "stroke-dasharray": "10 4 2 4" });
+
+  // Outer pill
+  el("rect", { x: px, y: py, width: pw, height: ph, rx: ph / 2, fill: "#f6f6f6", stroke: "#111111", "stroke-width": 1.6 });
+  // Specular rim hairline
+  el("line", { x1: px + 47, y1: py + 1.5, x2: px + pw - 47, y2: py + 1.5, stroke: "#111111", "stroke-width": 1.8 });
+  nb(px + pw / 2, py - 12, 2);
+
+  // 5 equal flex slots
+  const slotW = (pw - 2 * pad) / 5;
+  const slotH = ph - 2 * pad;
+  for (let i = 0; i < 5; i++) {
+    const sx = px + pad + i * slotW;
+    const sy = py + pad;
+    const active = i === 0;
+    el("rect", {
+      x: sx + 1, y: sy, width: slotW - 2, height: slotH, rx: slotH / 2,
+      fill: active ? "#dedede" : "#ffffff",
+      stroke: "#111111",
+      "stroke-width": active ? 1.3 : 0.75,
+      "stroke-dasharray": active ? "" : "4 3",
+    });
+    // Icon square placeholder (X inside)
+    const ix = sx + slotW / 2 - 14;
+    const iy = sy + 14;
+    el("rect", { x: ix, y: iy, width: 28, height: 28, rx: 3, fill: "none", stroke: "#111111", "stroke-width": 0.9 });
+    el("line", { x1: ix, y1: iy, x2: ix + 28, y2: iy + 28, stroke: "#777777", "stroke-width": 0.6 });
+    el("line", { x1: ix + 28, y1: iy, x2: ix, y2: iy + 28, stroke: "#777777", "stroke-width": 0.6 });
+    txt(sx + slotW / 2, sy + 57, active ? "LABEL · ACT" : "LABEL SLOT", { "text-anchor": "middle", "font-size": 8.4, "font-weight": 700, "letter-spacing": "0.06em" });
+    if (active) {
+      el("rect", { x: sx + slotW / 2 - 13, y: sy + 65, width: 26, height: 4.5, rx: 2.25, fill: "#111111" });
+    }
+  }
+
+  nb(px + pad + 18, py + pad + 14, 1);
+  nb(px + pw - 22, py + ph + 14, 3);
+
+  // Plan dimensions
+  dimH(px, px + pw, py - 56, py + ph / 2, py + ph / 2, "W = min(VW − 2·S1, 460)");
+  dimH(px + pad, px + pad + slotW, py + ph + 44, py + ph, py + ph, "FLEX (W−2·S2)/5", { below: true });
+  dimH(px, px + pad, py + ph + 44, py + ph, py + ph, "S2", { below: true, dx: -16 });
+  dimH(px + pw - pad, px + pw, py + ph + 44, py + ph, py + ph, "S2", { below: true, dx: 16 });
+  dimV(py, py + ph, px - 34, px, px, "H2 (REF 62)", "l");
+  dimV(py + pad, py + pad + slotH, px + pw + 26, px + pw - pad, px + pw - pad, "H1 = 48", "r");
+  callout(px + 18, py + 18, px + 70, py - 30, "R1 = H2 ÷ 2 (PILL)", "start");
+  callout(px + pad + slotW * 0.88, py + ph - 16, px + pw - 190, py + ph + 78, "P1 = 14 × 2.5 (ACTIVE PIP)", "end");
+
+  // Dashed Detail C circle on active slot
+  el("circle", { cx: px + pad + slotW / 2, cy: py + ph / 2, r: 58, fill: "none", stroke: "#111111", "stroke-width": 0.9, "stroke-dasharray": "5 3" });
+  callout(px + pad + slotW / 2 - 42, py + ph / 2 + 40, px + 14, py + ph + 86, "DETAIL C — TOUCH & HIT AREA", "start");
+
+  // 5. Bottom Detail Row
+  // Detail A: Nested Corner Geometry
+  viewTitle(460, 514, "DETAIL A — NESTED CORNER", "CONCENTRIC RADII · B1 & S2 CLEARANCE");
+  el("path", { d: "M 480 760 L 480 650 A 90 90 0 0 1 570 560 L 700 560", fill: "none", stroke: "#111111", "stroke-width": 1.6 });
+  el("path", { d: "M 508 760 L 508 650 A 62 62 0 0 1 570 588 L 700 588", fill: "none", stroke: "#111111", "stroke-width": 1.2, "stroke-dasharray": "4 3" });
+  el("circle", { cx: 570, cy: 650, r: 2.5, fill: "#111111" });
+  el("line", { x1: 570, y1: 650, x2: 506, y2: 586, stroke: "#111111", "stroke-width": 0.7 });
+  txt(515, 628, "R1", { "font-size": 10, "font-weight": 700 });
+  el("line", { x1: 570, y1: 650, x2: 526, y2: 606, stroke: "#555555", "stroke-width": 0.7 });
+  txt(556, 616, "R2", { "font-size": 10, "font-weight": 700 });
+  dimH(480, 508, 782, 760, 760, "B1 + S2", { below: true });
+  txt(480, 822, "R2 = R1 − B1 − S2 = 31 − 1 − 7 = 23 dp (REF)", { "font-size": 9.8, "font-weight": 600, fill: "#333333" });
+
+  // Detail C: Touch Target & Retention Envelope
+  viewTitle(820, 514, "DETAIL C — TOUCH & HIT AREA", "SCALE ≈ 2.4:1 · MINIMUM 48 DP TARGET");
+  const tx = 865, ty = 584, tw = 160, th = 116;
+  // Retention offset outer box
+  el("rect", { x: tx - 26, y: ty - 26, width: tw + 52, height: th + 52, rx: 14, fill: "none", stroke: "#888888", "stroke-width": 0.8, "stroke-dasharray": "3 3" });
+  // HitSlop box
+  el("rect", { x: tx - 10, y: ty - 10, width: tw + 20, height: th + 20, rx: 64, fill: "url(#hatch)", stroke: "#333333", "stroke-width": 0.8, "stroke-dasharray": "6 3" });
+  // Drawn item
+  el("rect", { x: tx, y: ty, width: tw, height: th, rx: 58, fill: "#f2f2f2", stroke: "#111111", "stroke-width": 1.4 });
+  el("rect", { x: tx + 56, y: ty + 18, width: 48, height: 48, rx: 4, fill: "#ffffff", stroke: "#111111", "stroke-width": 1 });
+  el("line", { x1: tx + 56, y1: ty + 18, x2: tx + 104, y2: ty + 66, stroke: "#777777", "stroke-width": 0.6 });
+  el("line", { x1: tx + 104, y1: ty + 18, x2: tx + 56, y2: ty + 66, stroke: "#777777", "stroke-width": 0.6 });
+  txt(tx + tw / 2, ty + 84, "ICON I1 = 20 × 20", { "text-anchor": "middle", "font-size": 9, "font-weight": 700 });
+  el("rect", { x: tx + tw / 2 - 18, y: ty + 96, width: 36, height: 6, rx: 3, fill: "#111111" });
+  dimV(ty, ty + th, tx - 42, tx, tx, "H1=48", "l");
+  dimH(tx - 26, tx - 10, ty + th + 48, ty + th + 26, ty + th + 10, "PR=10", { below: true, dx: -16 });
+  dimH(tx + tw, tx + tw + 10, ty + th + 48, ty + th, ty + th + 10, "HS=4", { below: true, dx: 18 });
+  nb(tx + tw + 26, ty - 26, 4);
+
+  // Safe Area Placement Schematic
+  viewTitle(460, 868, "SAFE-AREA & VIEWPORT PLACEMENT", "PROPORTIONAL SCHEMATIC · BOTTOM INSET CLEARANCE");
+  el("rect", { x: 460, y: 896, width: 620, height: 112, rx: 14, fill: "#fafafa", stroke: "#111111", "stroke-width": 1 });
+  el("rect", { x: 460, y: 980, width: 620, height: 28, fill: "url(#hatch)", stroke: "#555555", "stroke-width": 0.6 });
+  el("rect", { x: 520, y: 912, width: 500, height: 50, rx: 25, fill: "#ffffff", stroke: "#111111", "stroke-width": 1.3 });
+  txt(770, 941, "FLOATING DOCK (FILL − 2·S1, MAX 460)", { "text-anchor": "middle", "font-size": 9.2, "font-weight": 700, "letter-spacing": "0.08em" });
+  txt(770, 998, "SYSTEM GESTURE BAR KEEP-OUT (BI)", { "text-anchor": "middle", "font-size": 8.6, "font-weight": 700, "letter-spacing": "0.08em", stroke: "#ffffff", "stroke-width": 4, "paint-order": "stroke" });
+  dimV(962, 980, 1098, 1020, 1080, "SB=max(BI,12)", "r");
+  dimH(460, 520, 938, 938, 938, "S1", { below: true });
+  nb(1042, 968, 5);
+
+  // 6. Right Column — Variable Specification Tables
+  let tyTbl = 74;
+  tyTbl = table(1366, tyTbl, "SPACING & INSETS", [
+    ["S1", "outer-inset-x", "14 dp"],
+    ["S2", "pill-pad-xy", "7 dp"],
+    ["S3", "item-pad-y", "7 dp"],
+    ["RM", "rim-inset-x", "26 dp"],
+    ["SB", "bottom-offset", "max(BI, 12)"],
+    ["BI", "safe-inset-bot", "[TBD per OS]"],
+  ]);
+  tyTbl = table(1366, tyTbl, "SIZES & TOUCH", [
+    ["W",  "dock-width", "min(VW−2·S1, 460)"],
+    ["H1", "item-min-h", "48 dp (MD AA)"],
+    ["H2", "pill-height", "2·S2+H1 = 62"],
+    ["I1", "icon-size", "20 × 20 dp"],
+    ["P1", "active-pip", "14 × 2.5 dp"],
+    ["HS", "hit-slop", "4 dp"],
+    ["PR", "press-retain", "10 dp"],
+    ["B1", "border-stroke", "1 dp"],
+  ]);
+  tyTbl = table(1366, tyTbl, "RADII & ELEVATION", [
+    ["R1", "pill-radius", "999 (31 eff.)"],
+    ["R2", "item-radius", "R1−B1−S2 = 23"],
+    ["RP", "pip-radius", "2 dp"],
+    ["EV", "android-elev", "18 dp"],
+    ["SR", "shadow-radius", "18 dp"],
+    ["YO", "shadow-off-y", "10 dp"],
+    ["E1", "env-top", "SR−YO = 8 dp"],
+    ["E3", "env-bottom", "SR+YO = 28 dp"],
+  ]);
+  table(1366, tyTbl, "INTERACTION & A11Y", [
+    ["PS", "press-scale", "0.97 (no bounce)"],
+    ["TR", "tab-switch", "0 ms (peer)"],
+    ["HP", "haptic-event", "selectionAsync()"],
+    ["RL", "a11y-role", "tab + selected"],
+    ["BL", "blur-intensity", "65 (static)"],
+    ["OP", "pill-bg-alpha", "0.90 (dark)"],
+  ]);
+})();
+</script>
+</body>
+</html>

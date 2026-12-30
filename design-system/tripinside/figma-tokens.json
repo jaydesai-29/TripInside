@@ -1,0 +1,140 @@
+{
+  "$description": "TripInside two-layer Figma Variables & Text Styles pack following figma-designer rules (Core Colors -> Color System Light/Dark aliases + spacing + radius + Tailwind type scale).",
+  "collections": {
+    "spacing": {
+      "scope": "GAP",
+      "tokens": {
+        "spacing/0": 0,
+        "spacing/25": 2,
+        "spacing/50": 4,
+        "spacing/75": 8,
+        "spacing/100": 12,
+        "spacing/200": 16,
+        "spacing/300": 24,
+        "spacing/400": 32,
+        "spacing/500": 40,
+        "spacing/600": 48,
+        "spacing/700": 64,
+        "spacing/800": 80,
+        "spacing/900": 96
+      }
+    },
+    "radius": {
+      "scope": "CORNER_RADIUS",
+      "tokens": {
+        "radius/0": 0,
+        "radius/2": 2,
+        "radius/4": 4,
+        "radius/6": 6,
+        "radius/8": 8,
+        "radius/12": 12,
+        "radius/16": 16,
+        "radius/24": 24,
+        "radius/full": 9999
+      }
+    },
+    "Core Colors": {
+      "modes": ["Default"],
+      "palettes": {
+        "Primary": {
+          "role": "TripInside Aegean Ocean / Glacier",
+          "00": "#F2FAFD", "50": "#E6F3F8", "100": "#CCE7F2", "150": "#B2DBEC",
+          "200": "#92CBE3", "300": "#69BFE4", "350": "#50C1F0", "400": "#38BDF8",
+          "450": "#1EA7E2", "500": "#0B6E99", "600": "#095B80", "700": "#074764",
+          "800": "#06354C", "850": "#06293B", "900": "#051F2E", "950": "#06192B", "1000": "#04111D"
+        },
+        "Accent": {
+          "role": "TripInside Solar Amber / AA Terracotta",
+          "00": "#FFFBF2", "50": "#FAEED9", "100": "#F7DFB5", "150": "#F6D392",
+          "200": "#FCD34D", "300": "#FBBF24", "400": "#F59E0B", "500": "#A8570E",
+          "600": "#8C470B", "700": "#723A09", "800": "#592D07", "850": "#472405",
+          "900": "#361B04", "950": "#261202", "1000": "#160A01"
+        },
+        "Grayscale": {
+          "role": "Sunlit Limestone (light) & Obsidian/Midnight (dark)",
+          "00": "#FFFDF9", "50": "#FBF8F3", "100": "#F5F2EC", "150": "#ECE7DE",
+          "200": "#E8E1D6", "250": "#D4CAB9", "300": "#B7AD9C", "400": "#9EB0C4",
+          "450": "#8596AC", "500": "#556472", "600": "#334155", "700": "#223447",
+          "750": "#1A2B3D", "800": "#161D26", "850": "#122030", "870": "#10151C",
+          "900": "#0B141E", "950": "#090C10", "1000": "#000000"
+        },
+        "Green": {
+          "role": "Peace score / verified / Plan B active",
+          "00": "#F0FDF8", "50": "#DCFCEB", "100": "#BBF7D6", "200": "#6EE7B7",
+          "300": "#34D399", "400": "#10B981", "500": "#059669", "600": "#047857",
+          "700": "#065F46", "800": "#064E3B", "900": "#022C22", "1000": "#011A14"
+        },
+        "Red": {
+          "role": "SOS / emergency / destructive",
+          "00": "#FFF1F2", "50": "#FFE4E6", "100": "#FECDD3", "200": "#FDA4AF",
+          "300": "#FB7185", "400": "#F43F5E", "500": "#E11D48", "600": "#BE123C",
+          "700": "#9F1239", "800": "#881337", "900": "#4C0519", "1000": "#2B030E"
+        },
+        "Yellow": {
+          "role": "Warnings / scam-shield / budget near limit",
+          "00": "#FFFBEB", "50": "#FEF3C7", "100": "#FDE68A", "200": "#FCD34D",
+          "300": "#FBBF24", "400": "#F59E0B", "500": "#D97706", "600": "#B45309",
+          "700": "#92400E", "800": "#78350F", "900": "#451A03", "1000": "#290F01"
+        },
+        "Grayscale-Alpha": {
+          "700-16": "rgba(34, 52, 71, 0.16)",
+          "700-24": "rgba(34, 52, 71, 0.24)",
+          "700-40": "rgba(34, 52, 71, 0.40)",
+          "700-64": "rgba(34, 52, 71, 0.64)",
+          "700-80": "rgba(34, 52, 71, 0.80)"
+        }
+      }
+    },
+    "Color System": {
+      "modes": ["Light", "Dark"],
+      "tokens": {
+        "Surface/Primary":   { "Light": "Grayscale/00",   "Dark": "Grayscale/850" },
+        "Surface/Secondary": { "Light": "Grayscale/50",   "Dark": "Grayscale/900" },
+        "Surface/Elevated":  { "Light": "Grayscale/00",   "Dark": "Grayscale/800" },
+        "Surface/OLED":      { "Light": "Grayscale/50",   "Dark": "Grayscale/950" },
+        "Surface/Info-subtle": { "Light": "Primary/50",   "Dark": "Primary/850" },
+        "Surface/Success-Subtle": { "Light": "Green/50",  "Dark": "Green/900" },
+        "Surface/Warning-subtle": { "Light": "Yellow/50", "Dark": "Yellow/900" },
+        "Surface/Error-subtle": { "Light": "Red/50",      "Dark": "Red/900" },
+        "Border/Primary":    { "Light": "Grayscale/200",  "Dark": "Grayscale/750" },
+        "Border/Strong":     { "Light": "Grayscale/250",  "Dark": "Primary/400" },
+        "Action/Primary":    { "Light": "Primary/500",    "Dark": "Primary/400" },
+        "Action/Primary-Hover": { "Light": "Primary/600", "Dark": "Primary/350" },
+        "Action/Accent":     { "Light": "Accent/500",     "Dark": "Accent/400" },
+        "Action/Accent-Hover": { "Light": "Accent/600",   "Dark": "Accent/300" },
+        "Action/Error":      { "Light": "Red/600",        "Dark": "Red/600" },
+        "Text/Primary":      { "Light": "Grayscale/900",  "Dark": "Grayscale/100" },
+        "Text/Secondary":    { "Light": "Grayscale/500",  "Dark": "Grayscale/400" },
+        "Text/Tertiary":     { "Light": "Grayscale/500",  "Dark": "Grayscale/450" },
+        "Text/Inverted":     { "Light": "Grayscale/00",   "Dark": "Grayscale/950" },
+        "Text/Info":         { "Light": "Primary/500",    "Dark": "Primary/400" },
+        "Text/Success":      { "Light": "Green/600",      "Dark": "Green/400" },
+        "Text/Warning":      { "Light": "Yellow/700",     "Dark": "Yellow/300" },
+        "Text/Error":        { "Light": "Red/600",        "Dark": "Red/400" },
+        "Overlay/sm":        { "Light": "Grayscale-Alpha/700-24", "Dark": "Grayscale-Alpha/700-40" },
+        "Overlay/lg":        { "Light": "Grayscale-Alpha/700-64", "Dark": "Grayscale-Alpha/700-80" }
+      }
+    }
+  },
+  "textStyles": {
+    "Heading / Heading 1": { "size": 60, "lineHeight": 60, "weight": "Regular" },
+    "Heading / Heading 2": { "size": 48, "lineHeight": 48, "weight": "Regular" },
+    "Heading / Heading 3": { "size": 36, "lineHeight": 40, "weight": "Regular" },
+    "Heading / Heading 4": { "size": 30, "lineHeight": 36, "weight": "Regular" },
+    "Heading / Heading 5": { "size": 24, "lineHeight": 32, "weight": "Regular" },
+    "Heading / Heading 6": { "size": 20, "lineHeight": 28, "weight": "Regular" },
+    "Title / Title 1":     { "size": 20, "lineHeight": 28, "weight": "Medium" },
+    "Title / Title 2":     { "size": 18, "lineHeight": 28, "weight": "Medium" },
+    "Title / Title 3":     { "size": 16, "lineHeight": 24, "weight": "Medium" },
+    "Title / Title 4":     { "size": 14, "lineHeight": 20, "weight": "Medium" },
+    "Title / Title 5":     { "size": 12, "lineHeight": 16, "weight": "Medium" },
+    "Body / Body 3":       { "size": 16, "lineHeight": 24, "weight": "Regular" },
+    "Body / Body 6":       { "size": 14, "lineHeight": 20, "weight": "Regular" },
+    "Button / Button-lg":  { "size": 18, "lineHeight": 28, "weight": "SemiBold" },
+    "Button / Button-md":  { "size": 16, "lineHeight": 24, "weight": "SemiBold" },
+    "Button / Button-sm":  { "size": 14, "lineHeight": 20, "weight": "SemiBold" },
+    "Button / Button-Xsm": { "size": 12, "lineHeight": 16, "weight": "SemiBold" },
+    "Caption / Caption 3": { "size": 12, "lineHeight": 16, "weight": "SemiBold" },
+    "Caption / Caption 5": { "size": 12, "lineHeight": 16, "weight": "Regular" }
+  }
+}

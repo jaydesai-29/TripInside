@@ -1,0 +1,48 @@
+# Private / local plugin directory (never upload to GitHub)
+.plugins/
+**/.plugins/
+
+# Secrets & local environment files (NEVER commit)
+.env
+.env.*
+!.env.example
+.dev.vars
+*.local
+.tripinside-dev-db.json
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# Dependencies & build artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+web-build/
+.expo/
+**/.expo/
+.wrangler/
+**/.wrangler/
+*.tsbuildinfo
+
+# Generated native folders & local caches
+tripinside-mobile/android/
+tripinside-mobile/ios/
+expo-env.d.ts
+.metro-health-check*
+
+# Optional heavy generated video output folders (keep repo lightweight)
+globetrotter/brag-output*/
+tripinside-mobile/brag-output*/
+
+# Logs & OS files
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+Thumbs.db

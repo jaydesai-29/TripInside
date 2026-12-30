@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.local
+.env.*.local
+.dev.vars
+.wrangler
+.tripinside-dev-db.json
+*.log
+.DS_Store

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TripInside 3D Geodesic Compass (Three.js)</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0b141e;
+      color: #f5f2ec;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    canvas { display: block; width: 100%; height: 100%; }
+    .hud {
+      position: fixed;
+      left: 20px;
+      bottom: 18px;
+      pointer-events: none;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(245, 242, 236, 0.72);
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="hud">TripInside · 3D Geodesic Compass · 110 Instanced Waypoints</div>
+  <script type="module">
+    import * as THREE from "three";
+
+    // Deterministic PRNG so ?t=N captures are pixel-reproducible
+    let seed = 42027;
+    const rng = () => {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      return seed / 4294967296;
+    };
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b141e);
+    scene.fog = new THREE.FogExp2(0x0b141e, 0.09);
+
+    const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.1, 60);
+    camera.position.set(0, 1.45, 6.15);
+    camera.lookAt(0, 0, 0);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
+    renderer.setSize(innerWidth, innerHeight);
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    document.body.appendChild(renderer.domElement);
+
+    const group = new THREE.Group();
+    scene.add(group);
+
+    // Core dark-ocean sphere + Aegean geodesic wireframe shell
+    const coreGeo = new THREE.IcosahedronGeometry(1.18, 2);
+    const coreMat = new THREE.MeshStandardMaterial({
+      color: 0x0c2438,
+      roughness: 0.55,
+      metalness: 0.28,
+      flatShading: true,
+    });
+    group.add(new THREE.Mesh(coreGeo, coreMat));
+
+    const wireGeo = new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.205, 2));
+    const wireMat = new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.34 });
+    group.add(new THREE.LineSegments(wireGeo, wireMat));
+
+    // Great-circle orbital rings
+    const ringMatA = new THREE.MeshBasicMaterial({ color: 0x0b6e99, transparent: true, opacity: 0.55 });
+    const ringA = new THREE.Mesh(new THREE.TorusGeometry(1.75, 0.009, 8, 128), ringMatA);
+    ringA.rotation.x = Math.PI * 0.42;
+    group.add(ringA);
+
+    const ringMatB = new THREE.MeshBasicMaterial({ color: 0xf59e0b, transparent: true, opacity: 0.48 });
+    const ringB = new THREE.Mesh(new THREE.TorusGeometry(2.05, 0.007, 8, 128), ringMatB);
+    ringB.rotation.set(Math.PI * 0.62, Math.PI * 0.18, 0);
+    group.add(ringB);
+
+    // Orbiting solar amber destination beacon
+    const beaconGeo = new THREE.SphereGeometry(0.068, 20, 20);
+    const beaconMat = new THREE.MeshStandardMaterial({
+      color: 0xfcd34d,
+      emissive: 0xf59e0b,
+      emissiveIntensity: 1.4,
+      roughness: 0.2,
+    });
+    const beacon = new THREE.Mesh(beaconGeo, beaconMat);
+    ringA.add(beacon);
+
+    // 110 instanced waypoint pins (1 draw call for TripInside's 110 destinations)
+    const COUNT = 110;
+    const pinGeo = new THREE.SphereGeometry(0.022, 10, 10);
+    const pinMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+    const pins = new THREE.InstancedMesh(pinGeo, pinMat, COUNT);
+    const dummy = new THREE.Object3D();
+    const glacier = new THREE.Color(0x38bdf8);
+    const amber = new THREE.Color(0xf59e0b);
+    const emerald = new THREE.Color(0x10b981);
+
+    for (let i = 0; i < COUNT; i++) {
+      // Fibonacci sphere distribution for balanced real-globe coverage
+      const y = 1 - (i / (COUNT - 1)) * 2;
+      const radius = Math.sqrt(Math.max(0, 1 - y * y));
+      const theta = 2.399963229728653 * i + (rng() - 0.5) * 0.18;
+      const r = 1.24 + (i % 7 === 0 ? 0.05 : 0);
+      dummy.position.set(Math.cos(theta) * radius * r, y * r, Math.sin(theta) * radius * r);
+      const s = i % 9 === 0 ? 1.55 : 0.85 + rng() * 0.45;
+      dummy.scale.setScalar(s);
+      dummy.updateMatrix();
+      pins.setMatrixAt(i, dummy.matrix);
+      pins.setColorAt(i, i % 9 === 0 ? amber : i % 5 === 0 ? emerald : glacier);
+    }
+    pins.instanceMatrix.needsUpdate = true;
+    if (pins.instanceColor) pins.instanceColor.needsUpdate = true;
+    group.add(pins);
+
+    // Clean three-point lighting
+    const keyLight = new THREE.DirectionalLight(0xe6f3f8, 2.2);
+    keyLight.position.set(4, 3, 5);
+    scene.add(keyLight);
+
+    const rimLight = new THREE.DirectionalLight(0xf59e0b, 0.9);
+    rimLight.position.set(-4, -2, -3);
+    scene.add(rimLight);
+
+    scene.add(new THREE.AmbientLight(0x38bdf8, 0.42));
+
+    function frame(elapsed) {
+      group.rotation.y = elapsed * 0.24;
+      group.rotation.x = Math.sin(elapsed * 0.18) * 0.12;
+      ringB.rotation.z = elapsed * 0.22;
+
+      const ang = elapsed * 0.65;
+      beacon.position.set(Math.cos(ang) * 1.75, Math.sin(ang) * 1.75, 0);
+      beaconMat.emissiveIntensity = 1.2 + Math.sin(elapsed * 2.4) * 0.25;
+
+      renderer.render(scene, camera);
+    }
+
+    function disposeObject(root) {
+      root.traverse((obj) => {
+        if (obj.geometry) obj.geometry.dispose();
+        if (obj.material) {
+          const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+          for (const m of mats) {
+            for (const key in m) {
+              const v = m[key];
+              if (v && v.isTexture) v.dispose();
+            }
+            m.dispose();
+          }
+        }
+      });
+      root.parent?.remove(root);
+    }
+
+    const onResize = () => {
+      camera.aspect = innerWidth / innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(innerWidth, innerHeight);
+    };
+    addEventListener("resize", onResize, { passive: true });
+
+    const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
+    const tParam = new URLSearchParams(location.search).get("t");
+
+    if (tParam !== null) {
+      frame(Number.parseFloat(tParam) || 0);
+      window.__ready = true;
+    } else if (reduced) {
+      frame(1.8);
+      window.__ready = true;
+    } else {
+      const clock = new THREE.Clock();
+      renderer.setAnimationLoop(() => frame(clock.getElapsedTime()));
+      window.__ready = true;
+    }
+
+    addEventListener("beforeunload", () => {
+      renderer.setAnimationLoop(null);
+      removeEventListener("resize", onResize);
+      disposeObject(scene);
+      renderer.dispose();
+      renderer.forceContextLoss?.();
+    });
+  </script>
+</body>
+</html>

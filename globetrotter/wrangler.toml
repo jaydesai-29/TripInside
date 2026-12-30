@@ -1,0 +1,17 @@
+# Cloudflare Pages configuration for TripInside
+# Free-tier stack: Pages + Pages Functions + D1 SQLite (zero paid services required)
+# Create D1 DB once:  npx wrangler d1 create tripinside-db
+# Apply schema:       npx wrangler d1 execute tripinside-db --remote --file=./migrations/0001_init.sql
+# Set secrets:        npx wrangler pages secret put RAZORPAY_KEY_ID
+#                     npx wrangler pages secret put RAZORPAY_KEY_SECRET
+
+name = "tripinside"
+compatibility_date = "2025-05-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tripinside-db"
+database_id = "d57032a4-7e48-47bf-9645-9d06dc89d34a"
+migrations_dir = "migrations"
+

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TripInside Atlas Sea-Contour Shader (GLSL ES 3.00)</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0b141e;
+      color: #f5f2ec;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .hud {
+      position: fixed;
+      left: 20px;
+      bottom: 18px;
+      pointer-events: none;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(245, 242, 236, 0.72);
+    }
+    .err {
+      position: fixed;
+      inset: 24px;
+      display: none;
+      color: #fca5a5;
+      white-space: pre-wrap;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" aria-label="Animated coastal bathymetry contour shader"></canvas>
+  <div class="hud">TripInside Atlas · GLSL ES 3.00 Domain-Warped Contours</div>
+  <pre id="err" class="err"></pre>
+
+  <script type="module">
+    const canvas = document.getElementById("c");
+    const errEl = document.getElementById("err");
+    const gl = canvas.getContext("webgl2", { antialias: false, alpha: false, powerPreference: "high-performance" });
+
+    const fail = (msg) => {
+      errEl.textContent = msg;
+      errEl.style.display = "block";
+      console.error(msg);
+    };
+
+    if (!gl) {
+      fail("WebGL2 context unavailable.");
+      window.__ready = false;
+    } else {
+      const VERT = `#version 300 es
+        const vec2 tri[3] = vec2[3](vec2(-1.0, -1.0), vec2(3.0, -1.0), vec2(-1.0, 3.0));
+        void main() {
+          gl_Position = vec4(tri[gl_VertexID], 0.0, 1.0);
+        }`;
+
+      const FRAG = `#version 300 es
+        precision highp float;
+        uniform float u_time;
+        uniform vec2 u_resolution;
+        uniform vec2 u_mouse;
+        out vec4 fragColor;
+
+        float hash(vec2 p) {
+          return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+        }
+
+        float noise(vec2 p) {
+          vec2 i = floor(p);
+          vec2 f = fract(p);
+          vec2 u = f * f * (3.0 - 2.0 * f);
+          return mix(
+            mix(hash(i), hash(i + vec2(1.0, 0.0)), u.x),
+            mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x),
+            u.y
+          );
+        }
+
+        float fbm(vec2 p) {
+          float v = 0.0;
+          float a = 0.5;
+          mat2 rot = mat2(0.80, 0.60, -0.60, 0.80);
+          for (int i = 0; i < 5; i++) {
+            v += a * noise(p);
+            p = rot * p * 2.03 + vec2(1.7, 9.2);
+            a *= 0.5;
+          }
+          return v;
+        }
+
+        vec3 palette(float t) {
+          vec3 deep = vec3(0.035, 0.075, 0.125);   // #091320
+          vec3 sea = vec3(0.043, 0.255, 0.395);    // #0B4165
+          vec3 aegean = vec3(0.043, 0.431, 0.600); // #0B6E99
+          vec3 glacier = vec3(0.220, 0.741, 0.973);// #38BDF8
+          vec3 col = mix(deep, sea, smoothstep(0.0, 0.45, t));
+          col = mix(col, aegean, smoothstep(0.38, 0.78, t));
+          return mix(col, glacier, smoothstep(0.75, 1.05, t) * 0.42);
+        }
+
+        float sdRing(vec2 p, float r, float w) {
+          return abs(length(p) - r) - w;
+        }
+
+        void main() {
+          vec2 uv = gl_FragCoord.xy / max(u_resolution, vec2(1.0));
+          vec2 p = (uv * 2.0 - 1.0);
+          float aspect = u_resolution.x / max(u_resolution.y, 1.0);
+          p.x *= aspect;
+
+          vec2 m = (u_mouse * 2.0 - 1.0);
+          m.x *= aspect;
+          vec2 pShift = p - m * 0.06;
+
+          float t = u_time * 0.1;
+          vec2 q = vec2(
+            fbm(pShift * 0.95 + vec2(0.0, t)),
+            fbm(pShift * 0.95 + vec2(5.2, 1.3 - t * 0.6))
+          );
+          vec2 r = vec2(
+            fbm(pShift * 1.05 + 1.35 * q + vec2(1.7, 9.2) + t * 0.4),
+            fbm(pShift * 1.05 + 1.35 * q + vec2(8.3, 2.8) - t * 0.35)
+          );
+          float f = fbm(pShift * 1.15 + 1.1 * r);
+
+          // Midnight Coastal base + Aegean contour palette
+          vec3 midnight = vec3(0.043, 0.078, 0.118); // #0B141E
+          vec3 aegean = vec3(0.043, 0.431, 0.600);   // #0B6E99
+          vec3 glacier = vec3(0.220, 0.741, 0.973);  // #38BDF8
+          vec3 amber = vec3(0.961, 0.620, 0.043);    // #F59E0B
+
+          vec3 col = mix(midnight, palette(f), 0.92);
+          col = mix(col, aegean, smoothstep(0.45, 0.85, q.x) * 0.25);
+
+          // Crisp topographic bathymetry contour lines
+          float levels = f * 11.0;
+          float lineDist = abs(fract(levels - 0.5) - 0.5) / max(fwidth(levels), 0.001);
+          float contour = 1.0 - smoothstep(0.7, 1.55, lineDist);
+          col = mix(col, glacier, contour * 0.26);
+
+          // SDF geodesic compass rings & subtle axis hairlines (antialiased via fwidth)
+          float r1 = sdRing(pShift, 0.52, 0.0022);
+          float r2 = sdRing(pShift, 0.86, 0.0016);
+          float axisH = abs(pShift.y) - 0.0011;
+          float axisV = abs(pShift.x) - 0.0011;
+          float ringMask = smoothstep(fwidth(r1), -fwidth(r1), r1) * 0.34
+                         + smoothstep(fwidth(r2), -fwidth(r2), r2) * 0.22;
+          float crossFade = smoothstep(1.3, 0.0, length(pShift));
+          float crossMask = (smoothstep(fwidth(axisH), -fwidth(axisH), axisH)
+                          + smoothstep(fwidth(axisV), -fwidth(axisV), axisV)) * 0.08 * crossFade;
+          col = mix(col, glacier, clamp(ringMask + crossMask, 0.0, 1.0));
+
+          // Subtle solar amber beacon glint drifting along the outer geodesic ring
+          float ang = u_time * 0.28;
+          vec2 beacon = vec2(cos(ang), sin(ang)) * 0.86;
+          float dBeacon = length(pShift - beacon);
+          float glow = exp(-dBeacon * 14.0) * 0.65;
+          float core = smoothstep(0.014, 0.004, dBeacon);
+          col += amber * (glow + core * 0.95);
+
+          // Soft coastal vignette
+          float vig = 1.0 - smoothstep(0.65, 1.95, length(p * vec2(0.85, 1.05)));
+          col *= mix(0.62, 1.0, vig);
+
+          // Gentle dithering to suppress 8-bit banding
+          col += (hash(gl_FragCoord.xy) - 0.5) / 255.0;
+
+          fragColor = vec4(clamp(col, 0.0, 1.0), 1.0);
+        }`;
+
+      const compile = (type, src) => {
+        const sh = gl.createShader(type);
+        gl.shaderSource(sh, src);
+        gl.compileShader(sh);
+        if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+          throw new Error(gl.getShaderInfoLog(sh) || "Shader compile failed");
+        }
+        return sh;
+      };
+
+      let prog = null;
+      let rafId = 0;
+      const mouse = [0.5, 0.5];
+
+      const onMove = (e) => {
+        mouse[0] = e.clientX / Math.max(window.innerWidth, 1);
+        mouse[1] = 1.0 - e.clientY / Math.max(window.innerHeight, 1);
+      };
+
+      const resize = () => {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = Math.max(1, Math.floor(window.innerWidth * dpr));
+        const h = Math.max(1, Math.floor(window.innerHeight * dpr));
+        if (canvas.width !== w || canvas.height !== h) {
+          canvas.width = w;
+          canvas.height = h;
+          gl.viewport(0, 0, w, h);
+        }
+      };
+
+      try {
+        const vs = compile(gl.VERTEX_SHADER, VERT);
+        const fs = compile(gl.FRAGMENT_SHADER, FRAG);
+        prog = gl.createProgram();
+        gl.attachShader(prog, vs);
+        gl.attachShader(prog, fs);
+        gl.linkProgram(prog);
+        gl.deleteShader(vs);
+        gl.deleteShader(fs);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+          throw new Error(gl.getProgramInfoLog(prog) || "Program link failed");
+        }
+        gl.useProgram(prog);
+      } catch (err) {
+        fail(String(err));
+        window.__ready = false;
+        throw err;
+      }
+
+      const uTime = gl.getUniformLocation(prog, "u_time");
+      const uRes = gl.getUniformLocation(prog, "u_resolution");
+      const uMouse = gl.getUniformLocation(prog, "u_mouse");
+
+      const draw = (timeSec) => {
+        resize();
+        gl.uniform1f(uTime, timeSec);
+        gl.uniform2f(uRes, canvas.width, canvas.height);
+        gl.uniform2f(uMouse, mouse[0], mouse[1]);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+      };
+
+      const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
+      const tParam = new URLSearchParams(location.search).get("t");
+
+      if (tParam !== null) {
+        draw(Number.parseFloat(tParam) || 0);
+        window.__ready = true;
+      } else if (reduced) {
+        draw(2.5);
+        window.addEventListener("resize", () => draw(2.5), { passive: true });
+        window.__ready = true;
+      } else {
+        const start = performance.now();
+        const loop = (now) => {
+          draw((now - start) * 0.001);
+          rafId = requestAnimationFrame(loop);
+        };
+        window.addEventListener("pointermove", onMove, { passive: true });
+        window.addEventListener("resize", resize, { passive: true });
+        rafId = requestAnimationFrame(loop);
+        window.__ready = true;
+      }
+
+      window.addEventListener("beforeunload", () => {
+        cancelAnimationFrame(rafId);
+        if (prog) gl.deleteProgram(prog);
+      });
+    }
+  </script>
+</body>
+</html>

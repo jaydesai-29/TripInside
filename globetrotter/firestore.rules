@@ -1,0 +1,143 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Project: tripinside-c1834
+// Source: src/lib/firebase.ts, src/types.ts, src/App.tsx
+//
+// Collection: users
+// Document ID: {uid} (Firebase Auth UID of the document owner)
+// Access: Strictly owner-only (read, create, update, delete).
+//   Contains private/PII data (travel itineraries, masked document numbers,
+//   emergency contact names/phones, booking PNRs, split expenses).
+// Fields:
+//   - trips: list<map> (optional on initial partial merge, max 200 items)
+//       Array of Trip objects synced by syncTripsToFirestore().
+//   - vault: map (optional on initial partial merge, strict keys)
+//       UserVaultPayload object synced by syncVaultToFirestore():
+//       - documents: list<map> (required, max 100 items)
+//       - luggage: list<map> (required, max 300 items)
+//       - contacts: list<map> (required, max 50 items)
+//       - wishlistIds: list<string> (required, max 500 items)
+//       - splitExpenses: list<map> (required, max 500 items)
+//       - bookingRefs: list<map> (required, max 200 items)
+//       - fareWatches: list<map> (required, max 100 items)
+//   - updatedAt: string (required, ISO 8601 UTC/offset timestamp, 10..40 chars)
+//       Written by client via new Date().toISOString().
+//       Note: Regex validates format only, not logical calendar date or clock skew.
+//
+// Queries used by client:
+//   - getDoc(doc(db, "users", uid))
+//   - setDoc(doc(db, "users", uid), { trips, updatedAt }, { merge: true })
+//   - setDoc(doc(db, "users", uid), { vault, updatedAt }, { merge: true })
+//   (No collection-wide list queries; no subcollections used.)
+//
+// Note on ownership & immutability:
+//   Ownership is bound solely to the document ID matching request.auth.uid.
+//   No uid/ownerId/role/createdAt fields exist in the schema, and strict
+//   key allow-listing rejects any attempt to inject them.
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the request is from an authenticated Firebase Auth user
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the document path
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Validate that the document contains only allowed top-level fields
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    // Validate that all required fields exist
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    // Validate ISO 8601 date-time string format (format only, not logical validity)
+    function isValidDateString(dateStr) {
+      return dateStr is string &&
+        dateStr.size() >= 10 &&
+        dateStr.size() <= 40 &&
+        dateStr.matches("^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,9})?(Z|[+-]\\d{2}:\\d{2})$");
+    }
+
+    // Validate that a value is a list and enforces a maximum item count
+    function isValidList(value, maxSize) {
+      return value is list && value.size() <= maxSize;
+    }
+
+    // Validate that a map contains only the allowed keys
+    function isValidMap(mapData, allowedKeys) {
+      return mapData is map && mapData.keys().hasOnly(allowedKeys);
+    }
+
+    // ===============================================================
+    // Domain Validators (used in BOTH create and update)
+    // ===============================================================
+
+    function isValidVault(vault) {
+      let vaultKeys = [
+        'documents',
+        'luggage',
+        'contacts',
+        'wishlistIds',
+        'splitExpenses',
+        'bookingRefs',
+        'fareWatches'
+      ];
+      return isValidMap(vault, vaultKeys) &&
+        hasRequiredFields(vault, vaultKeys) &&
+        isValidList(vault.documents, 100) &&
+        isValidList(vault.luggage, 300) &&
+        isValidList(vault.contacts, 50) &&
+        isValidList(vault.wishlistIds, 500) &&
+        isValidList(vault.splitExpenses, 500) &&
+        isValidList(vault.bookingRefs, 200) &&
+        isValidList(vault.fareWatches, 100);
+    }
+
+    function isValidUserDoc(data) {
+      let allowedKeys = ['trips', 'vault', 'updatedAt'];
+      return data is map &&
+        hasOnlyAllowedFields(data, allowedKeys) &&
+        hasRequiredFields(data, ['updatedAt']) &&
+        isValidDateString(data.updatedAt) &&
+        (('trips' in data) || ('vault' in data)) &&
+        (!('trips' in data) || isValidList(data.trips, 200)) &&
+        (!('vault' in data) || isValidVault(data.vault));
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Strictly owner-scoped user sync document (trips + private vault).
+    // No collection-wide list access; only the owning UID can access their doc.
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && isValidUserDoc(request.resource.data);
+      allow update: if isOwner(uid) && isValidUserDoc(request.resource.data);
+      allow delete: if isOwner(uid);
+    }
+
+    // Default deny for all other documents and subcollections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

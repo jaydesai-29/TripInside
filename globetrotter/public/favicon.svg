@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TripInside Logo">
+  <defs>
+    <linearGradient id="ti-bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E88BD"/>
+      <stop offset="52%" stop-color="#09567B"/>
+      <stop offset="100%" stop-color="#06192B"/>
+    </linearGradient>
+    <radialGradient id="ti-glow" cx="76%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ti-beacon" x1="78" y1="22" x2="102" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#C86D18"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded App Icon Base -->
+  <rect x="0" y="0" width="128" height="128" rx="30" fill="url(#ti-bg)"/>
+  <rect x="0" y="0" width="128" height="128" rx="30" fill="url(#ti-glow)"/>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+
+  <!-- Map-Pin Portal Ring (represents looking "inside" every destination) -->
+  <path
+    d="M64 24c-19.33 0-35 15.32-35 34.22 0 21.86 24.42 42.18 32.3 48.16a4.5 4.5 0 0 0 5.4 0C74.58 100.4 99 80.08 99 58.22 99 39.32 83.33 24 64 24Z"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="8.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Geodesic Route Arc sweeping toward the beacon -->
+  <path
+    d="M44 72 C 49 51, 64 40, 81 36"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Start dot inside pin -->
+  <circle cx="44" cy="72" r="5" fill="#7DD3FC"/>
+
+  <!-- Inner compass core arc (subtle atlas depth) -->
+  <path
+    d="M52 80 C 60 66, 72 58, 84 55"
+    fill="none"
+    stroke="#7DD3FC"
+    stroke-opacity="0.55"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Terracotta Amber Destination Beacon -->
+  <circle cx="88" cy="34" r="11.5" fill="url(#ti-beacon)" stroke="#072136" stroke-width="3.5"/>
+  <circle cx="88" cy="34" r="4" fill="#FFFDF9"/>
+</svg>

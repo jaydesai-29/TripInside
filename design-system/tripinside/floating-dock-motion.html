@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>UI-DOCK-001 — Dimensional Drawing Motion Film (11s)</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #ffffff;
+    color: #111111;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    overflow: hidden;
+  }
+  .stage {
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    overflow: hidden;
+  }
+  .dw-cam {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1920px;
+    height: 1080px;
+    transform-origin: 0 0;
+    will-change: transform;
+  }
+  svg#film {
+    display: block;
+    width: 1920px;
+    height: 1080px;
+    background: #ffffff;
+  }
+  .controls {
+    position: fixed;
+    left: 50%;
+    bottom: 6px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border: 1px solid #111111;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.94);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    z-index: 20;
+  }
+  .controls button {
+    border: 1px solid #111111;
+    background: #ffffff;
+    color: #111111;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .controls button:hover { background: #111111; color: #ffffff; }
+  .controls input[type="range"] {
+    width: 180px;
+    accent-color: #111111;
+  }
+  .tc {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    min-width: 72px;
+    text-align: right;
+  }
+  .beat-lbl {
+    font-size: 9.5px;
+    color: #555555;
+    min-width: 120px;
+  }
+  @media print { .controls { display: none; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="dw-cam" id="cam">
+    <svg id="film" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div>
+</div>
+
+<div class="controls">
+  <button id="btnPlay" type="button">Pause</button>
+  <button id="btnReplay" type="button">Replay</button>
+  <input id="scrub" type="range" min="0" max="11" step="0.02" value="0" aria-label="Timeline scrubber" />
+  <span class="beat-lbl" id="beatLbl">CLOSE-UP</span>
+  <span class="tc" id="tc">0.0 / 11.0s</span>
+</div>
+
+<script>
+(function () {
+  const DURATION = 11.0;
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  const svg = document.getElementById("film");
+  const cam = document.getElementById("cam");
+  const btnPlay = document.getElementById("btnPlay");
+  const btnReplay = document.getElementById("btnReplay");
+  const scrub = document.getElementById("scrub");
+  const tcEl = document.getElementById("tc");
+  const beatEl = document.getElementById("beatLbl");
+
+  const clamp01 = (v) => Math.max(0, Math.min(1, v));
+  const lerp = (a, b, p) => a + (b - a) * p;
+  const eio = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+  const eo = (p) => 1 - Math.pow(1 - p, 3);
+  const seg = (t, a, b) => clamp01((t - a) / Math.max(1e-6, b - a));
+
+  // Registration timeline tracker
+  const items = [];
+  let win = { s: 0, st: 0, d: 0.4, idx: 0 };
+  const at = (s, st = 0, d = 0.45) => { win = { s, st, d, idx: 0 }; };
+
+  const mk = (tag, attrs = {}, mode = "f", parent = svg) => {
+    const n = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    const a = win.s + win.idx * win.st;
+    const b = a + win.d;
+    win.idx += 1;
+    if (mode === "d") {
+      n.setAttribute("pathLength", "1");
+      n.style.strokeDasharray = "1 2";
+      n.style.strokeDashoffset = "1";
+    } else {
+      n.style.opacity = "0";
+    }
+    const baseFillOp = attrs["fill-opacity"] !== undefined ? Number(attrs["fill-opacity"]) : (attrs.fill && attrs.fill !== "none" ? 1 : 0);
+    items.push({ n, mode, a, b, baseFillOp, hasFill: Boolean(attrs.fill && attrs.fill !== "none") });
+    parent.appendChild(n);
+    return n;
+  };
+
+  const txt = (x, y, str, attrs = {}, parent = svg) => {
+    const t = mk("text", Object.assign({
+      x, y,
+      "font-family": "Helvetica Neue, Helvetica, Arial, sans-serif",
+      "font-size": 11,
+      fill: "#111111",
+    }, attrs), "f", parent);
+    t.textContent = str;
+    return t;
+  };
+
+  // Defs
+  const defs = document.createElementNS(SVG_NS, "defs");
+  svg.appendChild(defs);
+  const mkArrow = (id, d) => {
+    const m = document.createElementNS(SVG_NS, "marker");
+    Object.entries({ id, viewBox: "0 0 8 8", refX: id === "arrS" ? 1 : 7, refY: 4, markerWidth: 7, markerHeight: 7, orient: "auto" }).forEach(([k, v]) => m.setAttribute(k, v));
+    const p = document.createElementNS(SVG_NS, "path");
+    p.setAttribute("d", d);
+    p.setAttribute("fill", "#111111");
+    m.appendChild(p);
+    defs.appendChild(m);
+  };
+  mkArrow("arrS", "M 7 1 L 1 4 L 7 7 z");
+  mkArrow("arrE", "M 1 1 L 7 4 L 1 7 z");
+
+  // Sheet border & identity footer (Beat 4)
+  at(7.2, 0.08, 0.7);
+  mk("rect", { x: 110, y: 20, width: 1700, height: 1038, rx: 16, fill: "#ffffff", stroke: "#111111", "stroke-width": 1.25 }, "d");
+  txt(136, 1044, "2026-12-29 | UI-DOCK-001 | MONOCHROME DIMENSIONAL FILM", { "font-size": 9.5, "letter-spacing": "0.1em", fill: "#555555" });
+  txt(1784, 1044, "FLOATING NAVIGATION DOCK, ARCHITECTURE | 11.0 S", { "text-anchor": "end", "font-size": 9.5, "letter-spacing": "0.1em", fill: "#555555" });
+
+  // Offset helpers (+110 x to center 1700 sheet inside 1920 16:9 frame)
+  const OX = 110;
+
+  // --- PLAN VIEW (Beat 1 close-up + Beat 2 pull-back) ---
+  const PX = OX + 460, PY = 186, PW = 760, PH = 112, PAD = 12;
+  const SLOT_W = (PW - 2 * PAD) / 5;
+  const SLOT_H = PH - 2 * PAD;
+
+  // Beat 1: Outer pill border, active slot, icon box, specular rim
+  at(0.15, 0.14, 0.7);
+  mk("rect", { x: PX, y: PY, width: PW, height: PH, rx: PH / 2, fill: "#f6f6f6", stroke: "#111111", "stroke-width": 1.6 }, "d");
+  mk("line", { x1: PX + 46, y1: PY + 1.5, x2: PX + PW - 46, y2: PY + 1.5, stroke: "#111111", "stroke-width": 1.9 }, "d");
+
+  // Active slot 0
+  at(0.9, 0.12, 0.55);
+  mk("rect", { x: PX + PAD + 1, y: PY + PAD, width: SLOT_W - 2, height: SLOT_H, rx: SLOT_H / 2, fill: "#dfdfdf", stroke: "#111111", "stroke-width": 1.3 }, "d");
+  const ix0 = PX + PAD + SLOT_W / 2 - 14, iy0 = PY + PAD + 14;
+  mk("rect", { x: ix0, y: iy0, width: 28, height: 28, rx: 3, fill: "none", stroke: "#111111", "stroke-width": 1 }, "d");
+  mk("line", { x1: ix0, y1: iy0, x2: ix0 + 28, y2: iy0 + 28, stroke: "#666666", "stroke-width": 0.65 }, "d");
+  mk("line", { x1: ix0 + 28, y1: iy0, x2: ix0, y2: iy0 + 28, stroke: "#666666", "stroke-width": 0.65 }, "d");
+  mk("rect", { x: PX + PAD + SLOT_W / 2 - 13, y: PY + PAD + 65, width: 26, height: 4.5, rx: 2.25, fill: "#111111", stroke: "#111111", "stroke-width": 0.5 }, "d");
+  txt(PX + PAD + SLOT_W / 2, PY + PAD + 57, "LABEL · ACT", { "text-anchor": "middle", "font-size": 8.4, "font-weight": 700, "letter-spacing": "0.06em" });
+
+  // Beat 1 header dims
+  at(1.55, 0.12, 0.4);
+  mk("line", { x1: PX - 34, y1: PY, x2: PX - 34, y2: PY + PH, stroke: "#111111", "stroke-width": 0.7, "marker-start": "url(#arrS)", "marker-end": "url(#arrE)" }, "f");
+  txt(PX - 42, PY + PH / 2 + 4, "H2 (62)", { "text-anchor": "end", "font-size": 10.5, "font-weight": 600 });
+
+  // Beat 2: Remaining 4 peer slots, centerlines, plan dims & title
+  at(2.35, 0.08, 0.45);
+  for (let i = 1; i < 5; i++) {
+    const sx = PX + PAD + i * SLOT_W;
+    const sy = PY + PAD;
+    mk("rect", { x: sx + 1, y: sy, width: SLOT_W - 2, height: SLOT_H, rx: SLOT_H / 2, fill: "#ffffff", stroke: "#111111", "stroke-width": 0.75, "stroke-dasharray": "4 3" }, "f");
+    const ix = sx + SLOT_W / 2 - 14, iy = sy + 14;
+    mk("rect", { x: ix, y: iy, width: 28, height: 28, rx: 3, fill: "none", stroke: "#111111", "stroke-width": 0.85 }, "d");
+    txt(sx + SLOT_W / 2, sy + 57, "LABEL SLOT", { "text-anchor": "middle", "font-size": 8.4, "font-weight": 700, "letter-spacing": "0.06em" });
+  }
+
+  at(3.15, 0.06, 0.45);
+  mk("line", { x1: PX - 26, y1: PY + PH / 2, x2: PX + PW + 26, y2: PY + PH / 2, stroke: "#999999", "stroke-width": 0.5, "stroke-dasharray": "10 4 2 4" }, "f");
+  mk("line", { x1: PX, y1: PY - 44, x2: PX + PW, y2: PY - 44, stroke: "#111111", "stroke-width": 0.7, "marker-start": "url(#arrS)", "marker-end": "url(#arrE)" }, "f");
+  txt(PX + PW / 2, PY - 50, "W = min(VW − 2·S1, 460)", { "text-anchor": "middle", "font-size": 10.5, "font-weight": 600 });
+  mk("line", { x1: PX + PW + 26, y1: PY + PAD, x2: PX + PW + 26, y2: PY + PAD + SLOT_H, stroke: "#111111", "stroke-width": 0.7, "marker-start": "url(#arrS)", "marker-end": "url(#arrE)" }, "f");
+  txt(PX + PW + 34, PY + PH / 2 + 4, "H1 = 48", { "font-size": 10.5, "font-weight": 600 });
+  txt(PX, 62, "PLAN VIEW — FRONT", { "font-size": 12.5, "font-weight": 700, "letter-spacing": "0.1em" });
+  txt(PX, 78, "SCALE ≈ 1.65:1 · 5 EQUAL FLEX SLOTS · ZERO SLIDE TRANSITION", { "font-size": 9.4, fill: "#555555", "letter-spacing": "0.06em" });
+
+  // --- EXPLODED MORPH LAYERS (Beat 3) ---
+  const morphs = [];
+  const isoDefs = [
+    { z: 0,   fill: "#ffffff", dash: "4 3", lbl: "L0 · SCROLL PASS-THROUGH" },
+    { z: 54,  fill: "#e5e5e5", dash: "",    lbl: "L1 · SHADOW FOOTPRINT (E1–E3)" },
+    { z: 108, fill: "#f2f2f2", dash: "",    lbl: "L2 · BLUR SURFACE (STATIC, I=65)" },
+    { z: 162, fill: "#fafafa", dash: "",    lbl: "L3 · SPECULAR RIM HAIRLINE" },
+    { z: 216, fill: "#ffffff", dash: "",    lbl: "L4 · 5× FLEX SLOTS + ACTIVE PIP" },
+  ];
+  const s = 0.88;
+  isoDefs.forEach((L, idx) => {
+    const g = document.createElementNS(SVG_NS, "g");
+    const rect = document.createElementNS(SVG_NS, "rect");
+    Object.entries({
+      x: 0, y: 0, width: 204, height: 64, rx: 32,
+      fill: L.fill, stroke: "#111111", "stroke-width": idx === 2 ? 1.6 : 1.0,
+      "stroke-dasharray": L.dash, "vector-effect": "non-scaling-stroke",
+    }).forEach(([k, v]) => rect.setAttribute(k, v));
+    g.appendChild(rect);
+    if (idx === 3) {
+      const rim = document.createElementNS(SVG_NS, "line");
+      Object.entries({ x1: 28, y1: 1, x2: 176, y2: 1, stroke: "#111111", "stroke-width": 2, "vector-effect": "non-scaling-stroke" }).forEach(([k, v]) => rim.setAttribute(k, v));
+      g.appendChild(rim);
+    }
+    if (idx === 4) {
+      for (let slot = 0; slot < 5; slot++) {
+        const sr = document.createElementNS(SVG_NS, "rect");
+        Object.entries({
+          x: 10 + slot * 37, y: 9, width: 33, height: 46, rx: 16,
+          fill: slot === 0 ? "#dcdcdc" : "none", stroke: "#111111", "stroke-width": 0.9,
+          "stroke-dasharray": slot === 0 ? "" : "3 2", "vector-effect": "non-scaling-stroke",
+        }).forEach(([k, v]) => sr.setAttribute(k, v));
+        g.appendChild(sr);
+      }
+    }
+    svg.appendChild(g);
+    morphs.push({ g, rect, z: L.z, start: 4.45 + idx * 0.16 });
+  });
+
+  at(6.15, 0.08, 0.45);
+  isoDefs.forEach((L) => {
+    const ly = 860 - L.z;
+    mk("line", { x1: OX + 236, y1: ly, x2: OX + 198, y2: ly, stroke: "#555555", "stroke-width": 0.55 }, "f");
+    txt(OX + 46, ly + 3, L.lbl, { "font-size": 8.0, "font-weight": 600, "letter-spacing": "0.04em" });
+  });
+  at(4.4, 0.08, 0.4);
+  txt(OX + 46, 514, "EXPLODED LAYER STACK", { "font-size": 12, "font-weight": 700, "letter-spacing": "0.1em" });
+  txt(OX + 46, 528, "STROKES FIRST · FILLS SETTLE AFTER", { "font-size": 9.2, fill: "#555555", "letter-spacing": "0.06em" });
+
+  // --- FULL SHEET DETAILS & TABLES (Beat 4) ---
+  at(7.45, 0.05, 0.45);
+  txt(OX + 46, 62, "NOTES", { "font-size": 12, "font-weight": 700, "letter-spacing": "0.1em" });
+  [
+    "1  Active slot: border B1 + fill tint + pip P1.",
+    "2  Top rim hairline inset RM = 26 dp each side.",
+    "3  5 equal FLEX slots = (W − 2·S2) / 5.",
+    "4  Touch area: 48 dp + HS=4 + PR=10 retain.",
+    "5  Gesture bar clearance: max(BI, 12).",
+    "   Peer switches commit instantaneously.",
+  ].forEach((ln, i) => txt(OX + 46, 88 + i * 21, ln, { "font-size": 9.6, fill: "#222222" }));
+
+  // Detail A: Nested Corner
+  at(7.85, 0.07, 0.45);
+  txt(PX, 514, "DETAIL A — NESTED CORNER", { "font-size": 12, "font-weight": 700, "letter-spacing": "0.1em" });
+  mk("path", { d: `M ${PX + 18} 760 L ${PX + 18} 650 A 90 90 0 0 1 ${PX + 108} 560 L ${PX + 230} 560`, fill: "none", stroke: "#111111", "stroke-width": 1.6 }, "d");
+  mk("path", { d: `M ${PX + 46} 760 L ${PX + 46} 650 A 62 62 0 0 1 ${PX + 108} 588 L ${PX + 230} 588`, fill: "none", stroke: "#111111", "stroke-width": 1.2, "stroke-dasharray": "4 3" }, "f");
+  txt(PX + 18, 796, "R2 = R1 − B1 − S2 = 23 dp (REF)", { "font-size": 9.8, "font-weight": 600, fill: "#333333" });
+
+  // Detail C: Touch Target
+  at(8.05, 0.07, 0.45);
+  txt(OX + 830, 514, "DETAIL C — TOUCH TARGET", { "font-size": 12, "font-weight": 700, "letter-spacing": "0.1em" });
+  mk("rect", { x: OX + 850, y: 560, width: 204, height: 158, rx: 14, fill: "none", stroke: "#888888", "stroke-width": 0.8, "stroke-dasharray": "3 3" }, "f");
+  mk("rect", { x: OX + 874, y: 584, width: 156, height: 110, rx: 55, fill: "#f2f2f2", stroke: "#111111", "stroke-width": 1.4 }, "d");
+  mk("rect", { x: OX + 928, y: 604, width: 48, height: 48, rx: 4, fill: "#ffffff", stroke: "#111111", "stroke-width": 1 }, "d");
+  txt(OX + 952, 676, "H1 = 48 · HS = 4 · PR = 10", { "text-anchor": "middle", "font-size": 9.2, "font-weight": 700 });
+
+  // Safe area schematic
+  at(8.2, 0.06, 0.45);
+  txt(PX, 864, "SAFE-AREA & VIEWPORT PLACEMENT", { "font-size": 12, "font-weight": 700, "letter-spacing": "0.1em" });
+  mk("rect", { x: PX, y: 886, width: 610, height: 108, rx: 14, fill: "#fafafa", stroke: "#111111", "stroke-width": 1 }, "d");
+  mk("rect", { x: PX + 54, y: 902, width: 502, height: 48, rx: 24, fill: "#ffffff", stroke: "#111111", "stroke-width": 1.3 }, "d");
+  txt(PX + 305, 930, "FLOATING DOCK (MAX 460)", { "text-anchor": "middle", "font-size": 9.2, "font-weight": 700, "letter-spacing": "0.08em" });
+  txt(PX + 305, 978, "SYSTEM GESTURE BAR KEEP-OUT (BI)", { "text-anchor": "middle", "font-size": 8.6, "font-weight": 700, fill: "#555555", "letter-spacing": "0.08em" });
+
+  // Right Column Variable Tables
+  const tableBlocks = [
+    ["SPACING & INSETS", [["S1","outer-inset-x","14 dp"],["S2","pill-pad-xy","7 dp"],["RM","rim-inset-x","26 dp"],["SB","bottom-offset","max(BI, 12)"],["BI","safe-inset-bot","[TBD]"]]],
+    ["SIZES & TOUCH",    [["W","dock-width","min(VW−2·S1,460)"],["H1","item-min-h","48 dp"],["H2","pill-height","2·S2+H1 = 62"],["I1","icon-size","20 × 20"],["P1","active-pip","14 × 2.5"],["HS","hit-slop","4 dp"],["PR","press-retain","10 dp"]]],
+    ["RADII & SHADOW",   [["R1","pill-radius","999 (31 eff.)"],["R2","item-radius","R1−B1−S2 = 23"],["E1","env-top","8 dp"],["E3","env-bottom","28 dp"]]],
+    ["INTERACTION",      [["PS","press-scale","0.97"],["TR","tab-switch","0 ms (peer)"],["HP","haptic","selectionAsync()"],["BL","blur","65 (static)"]]],
+  ];
+  let tyTbl = 74;
+  at(7.45, 0.015, 0.32);
+  tableBlocks.forEach(([title, rows]) => {
+    const x = OX + 1368;
+    const cw = [44, 114, 126], tw = 284, rh = 20;
+    txt(x, tyTbl - 7, title, { "font-size": 10.5, "font-weight": 700, "letter-spacing": "0.1em" });
+    mk("rect", { x, y: tyTbl, width: tw, height: rh, fill: "#efefef", stroke: "#111111", "stroke-width": 0.8 }, "d");
+    txt(x + 6, tyTbl + 13.5, "CODE", { "font-size": 8.6, "font-weight": 700 });
+    txt(x + cw[0] + 6, tyTbl + 13.5, "VARIABLE", { "font-size": 8.6, "font-weight": 700 });
+    txt(x + cw[0] + cw[1] + 6, tyTbl + 13.5, "VALUE", { "font-size": 8.6, "font-weight": 700 });
+    rows.forEach((r, i) => {
+      const ry = tyTbl + rh * (i + 1);
+      mk("rect", { x, y: ry, width: tw, height: rh, fill: i % 2 ? "#fafafa" : "#ffffff", stroke: "#111111", "stroke-width": 0.55 }, "f");
+      txt(x + 6, ry + 13.5, r[0], { "font-size": 9.4, "font-weight": 700 });
+      txt(x + cw[0] + 6, ry + 13.5, r[1], { "font-size": 9.3, fill: "#333333" });
+      txt(x + cw[0] + cw[1] + 6, ry + 13.5, r[2], { "font-size": 9.1, fill: "#111111" });
+    });
+    tyTbl += rh * (rows.length + 1) + 30;
+  });
+
+  // Camera keyframes (log-zoom interpolation!)
+  const CAM_KEYS = [
+    { t: 0.0,  cx: PX + 95,  cy: PY + 56, z: 3.1, lbl: "CLOSE-UP" },
+    { t: 2.3,  cx: PX + 115, cy: PY + 56, z: 2.95, lbl: "CLOSE-UP" },
+    { t: 4.1,  cx: PX + 380, cy: PY + 52, z: 1.65, lbl: "PLAN VIEW" },
+    { t: 4.5,  cx: PX + 360, cy: PY + 52, z: 1.62, lbl: "PLAN VIEW" },
+    { t: 6.4,  cx: OX + 275, cy: 745,     z: 1.75, lbl: "EXPLODED STACK" },
+    { t: 7.2,  cx: OX + 275, cy: 745,     z: 1.72, lbl: "EXPLODED STACK" },
+    { t: 9.1,  cx: 960,      cy: 540,     z: 0.995, lbl: "FULL SHEET" },
+    { t: 11.0, cx: 960,      cy: 540,     z: 0.985, lbl: "HOLD" },
+  ];
+
+  function sampleCam(t) {
+    if (t <= CAM_KEYS[0].t) return CAM_KEYS[0];
+    for (let i = 0; i < CAM_KEYS.length - 1; i++) {
+      const k0 = CAM_KEYS[i], k1 = CAM_KEYS[i + 1];
+      if (t <= k1.t) {
+        const p = eio(seg(t, k0.t, k1.t));
+        const z = Math.exp(lerp(Math.log(k0.z), Math.log(k1.z), p));
+        return { cx: lerp(k0.cx, k1.cx, p), cy: lerp(k0.cy, k1.cy, p), z, lbl: p > 0.45 ? k1.lbl : k0.lbl };
+      }
+    }
+    return CAM_KEYS[CAM_KEYS.length - 1];
+  }
+
+  function fitStage() {
+    const scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    cam.dataset.fit = String(scale);
+  }
+  window.addEventListener("resize", () => { fitStage(); render(curT); });
+  fitStage();
+
+  // Pure function of time t
+  function render(t) {
+    const fit = Number(cam.dataset.fit) || 1;
+    const vw = window.innerWidth, vh = window.innerHeight;
+    const c = sampleCam(t);
+    const z = c.z * fit;
+    const tx = vw / 2 - c.cx * z;
+    const ty = vh / 2 - c.cy * z;
+    cam.style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${z.toFixed(4)})`;
+
+    for (let i = 0; i < items.length; i++) {
+      const it = items[i];
+      if (it.mode === "d") {
+        const p = eio(seg(t, it.a, it.b));
+        it.n.style.strokeDashoffset = (1 - p).toFixed(3);
+        if (it.hasFill) {
+          const fp = clamp01((p - 0.55) / 0.45);
+          it.n.style.fillOpacity = (fp * it.baseFillOp).toFixed(3);
+        }
+      } else {
+        const p = eo(seg(t, it.a, it.b));
+        it.n.style.opacity = p.toFixed(3);
+      }
+    }
+
+    // Morph exploded layers from flat plan matrix to axonometric stack (strokes first, fills after!)
+    const flatM = [3.7, 0, 0, 1.75, PX, PY];
+    const isoM = [0.88 * s, 0.13 * s, -0.28 * s, 0.42 * s, OX + 248, 850];
+    for (let i = 0; i < morphs.length; i++) {
+      const m = morphs[i];
+      const p = eio(seg(t, m.start, m.start + 1.05));
+      const vis = seg(t, m.start - 0.15, m.start + 0.1);
+      m.g.style.opacity = vis.toFixed(3);
+      const a = lerp(flatM[0], isoM[0], p);
+      const b = lerp(flatM[1], isoM[1], p);
+      const c2 = lerp(flatM[2], isoM[2], p);
+      const d = lerp(flatM[3], isoM[3], p);
+      const e = lerp(flatM[4], isoM[4], p);
+      const f = lerp(flatM[5], isoM[5] - m.z, p);
+      m.g.setAttribute("transform", `matrix(${a.toFixed(3)} ${b.toFixed(3)} ${c2.toFixed(3)} ${d.toFixed(3)} ${e.toFixed(1)} ${f.toFixed(1)})`);
+      const fp = eo(seg(t, m.start + 0.55, m.start + 1.25));
+      m.rect.style.fillOpacity = fp.toFixed(3);
+    }
+
+    tcEl.textContent = `${t.toFixed(1)} / ${DURATION.toFixed(1)}s`;
+    beatEl.textContent = c.lbl;
+    scrub.value = t.toFixed(2);
+  }
+
+  window.__renderAt = (t) => { playing = false; curT = t; render(t); };
+
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let playing = !reduced;
+  let curT = reduced ? DURATION : 0;
+  let lastTs = performance.now();
+
+  function tick(ts) {
+    const dt = (ts - lastTs) / 1000;
+    lastTs = ts;
+    if (playing) {
+      curT += dt;
+      if (curT > DURATION) curT = 0;
+      render(curT);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  btnPlay.addEventListener("click", () => {
+    playing = !playing;
+    btnPlay.textContent = playing ? "Pause" : "Play";
+  });
+  btnReplay.addEventListener("click", () => {
+    curT = 0;
+    playing = true;
+    btnPlay.textContent = "Pause";
+    render(0);
+  });
+  scrub.addEventListener("input", () => {
+    playing = false;
+    btnPlay.textContent = "Play";
+    curT = Number(scrub.value);
+    render(curT);
+  });
+
+  render(curT);
+  btnPlay.textContent = playing ? "Pause" : "Play";
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
